@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://futzs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>How to create an Apple app-specific password</title>
+      <link>https://futzs.com/blog/apple-app-specific-password/</link>
+      <guid isPermaLink="true">https://futzs.com/blog/apple-app-specific-password/</guid>
+      <description>Create an app-specific password for your Apple Account in 5 steps, and fix the errors people hit most: no option, password refused, password stopped working.</description>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <author>contact@futzs.com (Serge Koudoro)</author>
+    </item>
+    <item>
       <title>How to add your Brightspace (D2L) calendar to Google Calendar</title>
       <link>https://futzs.com/blog/brightspace-calendar-google-calendar/</link>
       <guid isPermaLink="true">https://futzs.com/blog/brightspace-calendar-google-calendar/</guid>
