@@ -105,7 +105,9 @@ keeps them up to date. It can also copy your Google events back (two-way).</p>
 <ol>
 <li>Open the <a href="https://workspace.google.com/marketplace/app/icalsync/1001284326178">ICalSync listing</a> on the Google Workspace Marketplace and choose
    <strong>Install</strong>. Google shows the permissions the add-on needs: calendar access,
-   so it can create and update the events you ask for.</li>
+   so it can create and update the events you ask for. <strong>Keep every box
+   ticked</strong>, including <em>Allow this application to run when you are not
+   present</em>: without it, your calendars only update while ICalSync is open.</li>
 <li>Open Google Calendar and click the ICalSync icon in the right side panel.</li>
 <li>Click <strong>Connect a calendar</strong> and follow the steps below.</li>
 </ol>
@@ -355,6 +357,12 @@ their first calendar syncing once a day.</p>
 <p>Open the link in a browser. If it downloads a text file starting with
 <code>BEGIN:VCALENDAR</code>, the link is fine; check the Google calendar you picked. If
 it asks you to sign in, it is a web page link, not the ICS link.</p>
+<h3 id="background-sync">My calendar stops updating when ICalSync is closed</h3>
+<p>On Google&rsquo;s permission screen, <em>Allow this application to run when you are
+not present</em> was left unticked. ICalSync needs it to sync in the background.
+Open ICalSync: it shows <strong>Background sync is off</strong>. Click <strong>Turn on background
+sync</strong>, keep every box ticked, then close and reopen ICalSync. Your calendars
+catch up within minutes.</p>
 <h3 id="account-disconnected">Account disconnected</h3>
 <p>The connected account refused access: the app-specific password was revoked,
 the Microsoft or Google access was removed, or the password changed. Open
@@ -379,7 +387,7 @@ zone of the source and of the Google calendar.</p>
     <a href="#rental">Rental properties</a>
     <a href="#plans">Plans and trial</a>
     <a href="#troubleshooting">Troubleshooting</a>
-<a class="sub" href="#nothing-appeared-after-i-added-a-calendar-link">Nothing appeared after I added a calendar link</a><a class="sub" href="#account-disconnected">Account disconnected</a><a class="sub" href="#events-are-duplicated">Events are duplicated</a><a class="sub" href="#times-are-off-by-an-hour">Times are off by an hour</a>  </aside>
+<a class="sub" href="#nothing-appeared-after-i-added-a-calendar-link">Nothing appeared after I added a calendar link</a><a class="sub" href="#background-sync">My calendar stops updating when ICalSync is closed</a><a class="sub" href="#account-disconnected">Account disconnected</a><a class="sub" href="#events-are-duplicated">Events are duplicated</a><a class="sub" href="#times-are-off-by-an-hour">Times are off by an hour</a>  </aside>
 </div>
 </main>
 <footer class="site-footer">
