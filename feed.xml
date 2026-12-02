@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://futzs.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>How to add your Schoology calendar to Google Calendar (for students and parents)</title>
+      <link>https://futzs.com/blog/schoology-calendar-google-calendar/</link>
+      <guid isPermaLink="true">https://futzs.com/blog/schoology-calendar-google-calendar/</guid>
+      <description>Turn on Schoology&#39;s iCal link, add it to Google Calendar, and fix the usual problems: missing option, empty calendar errors, slow updates and wrong times.</description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <author>contact@futzs.com (Serge Koudoro)</author>
+    </item>
+    <item>
       <title>How to create an Apple app-specific password</title>
       <link>https://futzs.com/blog/apple-app-specific-password/</link>
       <guid isPermaLink="true">https://futzs.com/blog/apple-app-specific-password/</guid>

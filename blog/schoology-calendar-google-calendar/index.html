@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add Schoology calendar to Google Calendar: iCal feed guide</title>
+<meta name="description" content="Turn on Schoology&#39;s iCal link, add it to Google Calendar, and fix the usual problems: missing option, empty calendar errors, slow updates and wrong times.">
+<link rel="canonical" href="https://futzs.com/blog/schoology-calendar-google-calendar/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Serge Koudoro">
+<meta name="theme-color" content="#b68235">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Futzs">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Add Schoology calendar to Google Calendar: iCal feed guide">
+<meta property="og:description" content="Turn on Schoology&#39;s iCal link, add it to Google Calendar, and fix the usual problems: missing option, empty calendar errors, slow updates and wrong times.">
+<meta property="og:url" content="https://futzs.com/blog/schoology-calendar-google-calendar/">
+<meta property="og:image" content="https://futzs.com/images/icalsync/2-connect.webp">
+<meta property="og:image:alt" content="How to add your Schoology calendar to Google Calendar (for students and parents)">
+<meta property="article:published_time" content="2026-12-02"><meta property="article:author" content="Serge Koudoro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Add Schoology calendar to Google Calendar: iCal feed guide">
+<meta name="twitter:description" content="Turn on Schoology&#39;s iCal link, add it to Google Calendar, and fix the usual problems: missing option, empty calendar errors, slow updates and wrong times.">
+<meta name="twitter:image" content="https://futzs.com/images/icalsync/2-connect.webp">
+
+<link rel="icon" href="/images/futzs_favicon.png">
+<link rel="apple-touch-icon" href="/images/futzs_favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Futzs — Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/main.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://futzs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://futzs.com/blog/"},{"@type":"ListItem","position":3,"name":"How to add your Schoology calendar to Google Calendar (for students and parents)","item":"https://futzs.com/blog/schoology-calendar-google-calendar/"}]},{"@type":"BlogPosting","headline":"How to add your Schoology calendar to Google Calendar (for students and parents)","description":"Turn on Schoology's iCal link, add it to Google Calendar, and fix the usual problems: missing option, empty calendar errors, slow updates and wrong times.","url":"https://futzs.com/blog/schoology-calendar-google-calendar/","mainEntityOfPage":{"@type":"WebPage","@id":"https://futzs.com/blog/schoology-calendar-google-calendar/"},"publisher":{"@id":"https://futzs.com/#organization"},"inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-02","author":{"@type":"Person","name":"Serge Koudoro"},"image":"https://futzs.com/images/icalsync/2-connect.webp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I add my Schoology calendar to Google Calendar?","acceptedAnswer":{"@type":"Answer","text":"In Schoology, click your name at the top right, choose Settings, and enable Share Your Schoology Calendar. Copy the iCal link it shows. On a computer, open Google Calendar, click the plus sign next to Other calendars, choose From URL, paste the link and click Add calendar."}},{"@type":"Question","name":"Where is the Schoology iCal feed?","acceptedAnswer":{"@type":"Answer","text":"It is not on the Calendar page. It is in Account Settings, under Share Your Schoology Calendar. Once you enable it, Schoology shows an iCal link you can copy. Some schools turn options off or rename menus, so if you cannot find it, ask your school's Schoology contact."}},{"@type":"Question","name":"Can parents add their child's Schoology calendar to Google Calendar?","acceptedAnswer":{"@type":"Answer","text":"A parent account has its own Share Your Schoology Calendar setting. PowerSchool's help does not say whether that link carries the child's course events, and it varies with school setup. Add it and check. If your child's assignments are missing, ask your child for the link from their student account."}},{"@type":"Question","name":"Why does Schoology say I cannot share my calendar?","acceptedAnswer":{"@type":"Answer","text":"The sharing setting only works if your Schoology calendar has at least one entry. If it is blank, Schoology shows an error. Add a personal event, enable sharing, then delete the event if you want."}},{"@type":"Question","name":"Why is my Schoology calendar not updating in Google Calendar?","acceptedAnswer":{"@type":"Answer","text":"A calendar added with From URL is refreshed on Google's schedule, which Google does not publish and you cannot change. Changes can take several hours to a day. A sync tool such as ICalSync checks the link every few minutes and copies the changes into a calendar you own."}}]}]}</script>
+<script defer src="https://umami.futzs.com/script.js" data-website-id="d2bf791f-8216-49e3-bc20-667f38af4393" data-domains="futzs.com"></script>
+</head>
+<body>
+<div class="nav-wrap">
+  <div class="nav-shell" data-nav>
+    <div class="nav-row">
+      <a class="nav-brand" href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <div class="nav-links" id="nav-links">
+          <div class="nav-drop">
+            <a class="nav-link" href="/apps/">Apps <span class="caret">&#9662;</span></a>
+            <div class="nav-drop-panel">
+              <a href="/apps/icalsync/">
+                <strong>ICalSync</strong><span>Outlook, iCloud, another Google account, Airbnb, Booking.com or any iCal (.ics) link: ICalSync copies them into Google Calendar, or keeps both sides in step, every few minutes instead of the 8 to 24 hours Google&#39;s own &#34;From URL&#34; takes.</span>
+              </a>
+              <a href="/apps/quickreplies/">
+                <strong>Quick Replies</strong><span>Create shortcuts for the messages you send most often, and send them in any Google Chat conversation with /qr.</span>
+              </a>
+              <a href="/apps/dutydesk/">
+                <strong>DutyDesk</strong><span>Google Chat can&#39;t mention a group. DutyDesk can. It runs your on-call rotation inside the space your team already uses, posts every shift handoff, and turns each @DutyDesk into a request the person on duty can claim, reassign and resolve.</span>
+              </a>
+              <a href="/apps/unlinker/">
+                <strong>Unlinker</strong><span>Some documents must go out without a single clickable link: grant applications, court filings, submissions with a no-hyperlink rule. Unlinker removes the links from a PDF and turns the blue link text black, in two clicks, without leaving Drive.</span>
+              </a>
+              <hr>
+              <a class="nav-drop-all" href="/apps/">All apps &amp; libraries</a>
+            </div>
+          </div>
+          <a class="nav-link" href="/services/">Services</a>
+          <a class="nav-link" href="/partnership/">Partnership</a>
+          <a class="nav-link is-current" href="/blog/">Blog</a>
+          <a class="nav-link" href="/help/">Help</a>
+        <a class="btn btn-pill nav-cta-inline" href="/contact/">Contact</a>
+      </div>
+      <a class="btn btn-pill nav-cta" href="/contact/">Contact</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</div><main id="content">
+<article class="post">
+  <a class="back" href="/blog/">&larr; Blog</a>
+  <span class="kicker">Guide · ICalSync</span>
+  <h1>How to add your Schoology calendar to Google Calendar (for students and parents)</h1>
+  <div class="post-meta">Serge Koudoro &middot; 7 min read</div>
+  <div class="prose flush"><p>Schoology is where teachers post assignments and events. Google Calendar is
+where many families actually plan the week: practice, appointments, the
+dentist, and the science project due Thursday. If the school dates live only
+in Schoology, someone has to check two places every day.</p>
+<p>Schoology can publish your calendar as an iCal link that Google Calendar can
+read. The catch is that the option is not where most people look, and the
+standard Google setup updates slowly. This guide covers where the link is, how
+it works for students and for parents, and what goes wrong.</p>
+<h2 id="the-short-version">The short version</h2>
+<ol>
+<li>In Schoology, click your name at the top right and choose <strong>Settings</strong>.</li>
+<li>Under <strong>Share Your Schoology Calendar</strong>, enable the option.</li>
+<li>Copy the iCal link Schoology shows.</li>
+<li>On a computer, open Google Calendar. Next to <strong>Other calendars</strong>, click
+   <strong>+</strong> and choose <strong>From URL</strong>.</li>
+<li>Paste the link and click <strong>Add calendar</strong>.</li>
+</ol>
+<p>PowerSchool, which owns Schoology, documents these steps in
+<a href="https://uc.powerschool-docs.com/en/schoology/latest/personal-account-calendar-sharing-and-account-linking">Personal account: Calendar sharing and account linking</a>
+and in the student version,
+<a href="https://uc.powerschool-docs.com/en/schoology/latest/personal-account-students-share-your-calendar">Personal account (students): share your calendar</a>.
+Your school may label menus a little differently, especially if it uses a
+custom Schoology theme.</p>
+<h2 id="where-the-ical-link-lives-and-why-it-is-easy-to-miss">Where the iCal link lives, and why it is easy to miss</h2>
+<p>Most people open <strong>Calendar</strong> in Schoology and look for an Export button. The
+feed is not there. It is an account setting, because it covers your account,
+not one course.</p>
+<p>Two details from PowerSchool&rsquo;s help catch people out:</p>
+<ul>
+<li><strong>The calendar cannot be empty.</strong> The setting only works if your Schoology
+  calendar has at least one entry. On a blank calendar, Schoology shows an
+  error instead of a link. Early in the school year, before teachers have
+  posted anything, add a personal event, enable sharing, and delete the event
+  afterward if you want.</li>
+<li><strong>The option may be missing.</strong> Schools control a lot of what users can see
+  in Schoology. If there is no <strong>Share Your Schoology Calendar</strong> section in
+  your settings, the school may have turned it off for your account type. The
+  school&rsquo;s Schoology administrator or tech help desk is the place to ask.
+  There is no way around it from your side.</li>
+</ul>
+<h2 id="for-parents-whose-calendar-is-in-the-link">For parents: whose calendar is in the link?</h2>
+<p>Parent accounts have the same setting. PowerSchool&rsquo;s
+<a href="https://uc.powerschool-docs.com/en/schoology/latest/personal-account-parents-settings">parent settings page</a>
+says that once you enable it, &ldquo;Schoology will provide an iCal link&rdquo; for &ldquo;your
+Schoology calendar.&rdquo; It does not say whether that includes your child&rsquo;s course
+events, and in practice it depends on how the school set up parent access.</p>
+<p>The same page notes that you can toggle into your child&rsquo;s account from the
+parent account to see their work and activity. That view is for reading in
+Schoology, and the help pages do not describe an iCal link for it.</p>
+<p>So the honest advice is: add the parent link, then look at the coming week. If
+your child&rsquo;s assignments are there, you are done. If only school-wide events
+show, or nothing does, you have two options:</p>
+<ul>
+<li>Ask your child to copy the iCal link from their own student account and
+  share it with you. You can add it to your Google Calendar the same way.</li>
+<li>Ask the school whether parent calendar sharing includes student courses in
+  their setup. Some districts tell parents to use the student account for
+  this.</li>
+</ul>
+<p>If you have children at different schools, each school may give you a separate
+parent account. You can link them in Schoology, but each one has its own
+calendar link, so add each link separately.</p>
+<h2 id="three-ways-to-get-schoology-into-google-calendar">Three ways to get Schoology into Google Calendar</h2>
+<p>Once you have the link, there are three ways to use it. They look similar on
+day one and behave very differently by week three.</p>
+<h3 id="option-1-subscribe-with-from-url">Option 1: subscribe with &ldquo;From URL&rdquo;</h3>
+<p>This is the method in PowerSchool&rsquo;s guide and in the short version above.
+Google Calendar keeps the link and fetches the file again from time to time.</p>
+<p>It is free and quick. The limits:</p>
+<ul>
+<li><strong>Slow updates.</strong> Google does not publish how often it re-reads a subscribed
+  link, and you cannot make it faster. A new assignment or a moved test can
+  take several hours to a day to appear. We go into the reasons in
+  <a href="/blog/calendar-not-updating/">why your Google Calendar subscription is not updating</a>.</li>
+<li><strong>Read-only events.</strong> You cannot edit, move or add notes to subscribed
+  events.</li>
+<li><strong>Computer only for setup.</strong> According to
+  <a href="https://support.google.com/calendar/answer/37100">Google&rsquo;s help page</a>, you
+  must use a computer web browser to subscribe. The Google Calendar app on
+  Android, iPhone or iPad cannot add it. Once added on a computer, it shows on
+  your phone too.</li>
+</ul>
+<h3 id="option-2-import-a-file-once">Option 2: import a file once</h3>
+<p>Google Calendar can import an <code>.ics</code> file under <strong>Settings → Import &amp; export</strong>.
+That copies a snapshot. The events become editable, but they never update. When
+a teacher moves a due date, Google keeps showing the old one. This is only
+useful for dates that will not change, like a printed exam schedule.</p>
+<h3 id="option-3-sync-the-link-into-a-calendar-you-own">Option 3: sync the link into a calendar you own</h3>
+<p>The third option keeps the Schoology link as the source and copies its events
+into one of your own Google calendars, checking for changes every few minutes.
+New assignments appear, moved dates move, and deleted events go away.</p>
+<p>This is what <a href="/apps/icalsync/">ICalSync</a> does. It is a Google Workspace add-on
+that opens in the right-hand side panel of Google Calendar on a computer.</p>
+<p><img alt="ICalSync side panel in Google Calendar: pick where the calendar lives, then choose the Google calendar it lands in" height="800" loading="lazy" src="/images/icalsync/2-connect.webp" width="1280" /></p>
+<h3 id="side-by-side">Side by side</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Subscribe (From URL)</th>
+<th>Import once</th>
+<th>Sync (ICalSync)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New and moved due dates</td>
+<td>Hours to a day, on Google&rsquo;s schedule</td>
+<td>Never</td>
+<td>Every 5 to 15 minutes, or right away with <strong>Sync now</strong></td>
+</tr>
+<tr>
+<td>Edit, recolor or add notes</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Reminders on each due date</td>
+<td>No per-event control</td>
+<td>Manual</td>
+<td>Your calendar&rsquo;s default reminders apply</td>
+</tr>
+<tr>
+<td>Set up from a phone</td>
+<td>No</td>
+<td>No</td>
+<td>No (Google Calendar add-ons run on a computer)</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Free</td>
+<td>Free</td>
+<td>14-day free trial, then a paid plan from $4/month</td>
+</tr>
+</tbody>
+</table>
+<h2 id="setting-up-the-sync-with-icalsync">Setting up the sync with ICalSync</h2>
+<ol>
+<li>Install ICalSync from the
+   <a href="https://workspace.google.com/marketplace/app/icalsync/1001284326178">Google Workspace Marketplace</a>
+   and open it from the right-hand panel of Google Calendar.</li>
+<li>There is no Schoology button. On the start card, under <strong>Something else</strong>,
+   choose <strong>Other calendar link (.ics)</strong>. The hint reads &ldquo;Any link that ends in
+   .ics or starts with webcal://&rdquo;, and the Schoology iCal link works there.</li>
+<li>Paste the link, give it a short name such as <em>Schoology</em>, pick the Google
+   calendar the events should land in, and click <strong>Sync</strong>.</li>
+</ol>
+<p>It helps to create a separate Google calendar first (<strong>Other calendars → + →
+Create new calendar</strong>), for example <em>Schoology - Maya</em> if you are a parent
+tracking more than one child. Each child gets a color, and you can set a
+default reminder like &ldquo;1 day before&rdquo; that every due date picks up.</p>
+<p>ICalSync checks the link every 5 minutes on the trial and the Pro plan, and
+every 15 minutes on Personal. <strong>Sync now</strong> runs it immediately. The sync is
+one-way: changes in Schoology reach Google, not the other way around.</p>
+<p>The trial lasts 14 days and starts when you connect your first calendar, not
+when you install. No credit card. After that, Personal is $4/month or
+$39/year for 5 calendars, and Pro is $9/month or $86/year for 20 calendars.</p>
+<h2 id="fixing-common-problems">Fixing common problems</h2>
+<h3 id="share-your-schoology-calendar-gives-an-error">&ldquo;Share Your Schoology Calendar&rdquo; gives an error</h3>
+<p>Your calendar is probably empty. Add one personal event in Schoology, then try
+again.</p>
+<h3 id="the-option-is-not-in-settings">The option is not in Settings</h3>
+<p>Your school controls it. Ask the school&rsquo;s Schoology contact whether calendar
+sharing is turned on for students or parents. If you are a parent, check
+whether the option appears when you are in your own account rather than your
+child&rsquo;s view.</p>
+<h3 id="times-are-off-by-an-hour-or-more">Times are off by an hour or more</h3>
+<p>Schoology uses the time zone set on your account. Click your name, choose
+<strong>Settings</strong>, and check <strong>Timezone</strong> (see PowerSchool&rsquo;s
+<a href="https://uc.powerschool-docs.com/en/schoology/latest/personal-account-settings">account settings page</a>).
+Then check Google Calendar&rsquo;s own time zone under <strong>Settings → General</strong>. If
+the two disagree, due times shift.</p>
+<h3 id="every-event-appears-twice">Every event appears twice</h3>
+<p>You likely added the link twice: once with <strong>From URL</strong> and once in a sync
+tool, or a second subscription after the first seemed to fail. Remove the
+extra calendar under <strong>Other calendars</strong> and keep one.</p>
+<h3 id="the-link-stopped-working">The link stopped working</h3>
+<p>PowerSchool&rsquo;s help pages do not describe resetting the Schoology link, so we
+cannot tell you what happens to an old link in every case. If Google Calendar
+or a sync tool says the link cannot be read, go back to <strong>Settings</strong>, check
+that sharing is still enabled, copy the link again and replace the old one.</p>
+<h2 id="keep-the-link-private-especially-for-kids">Keep the link private, especially for kids</h2>
+<p>The iCal link works without a password. Anyone who has it can read the
+calendar: course names, event titles, and sometimes descriptions. For a
+student, that can reveal a school, a class schedule and where they will be on
+a given day.</p>
+<p>Paste it only into tools you trust. Do not post it in group chats, forums or
+screenshots when asking for help. If you need help, describe the problem and
+leave the link out.</p>
+<h2 id="which-option-to-choose">Which option to choose</h2>
+<p>If you glance at the calendar to see the shape of the week, <strong>From URL</strong> is
+free and good enough. If you plan homework around due dates, or you are a
+parent who wants to know about the test before the night before, the delay
+will catch you eventually, and a sync that checks every few minutes is worth
+it.</p>
+<p>The same method works with other school platforms. Our guide to
+<a href="/blog/canvas-calendar-google-calendar/">adding the Canvas calendar to Google Calendar</a>
+covers Canvas, and <a href="/help/icalsync/">the ICalSync help pages</a> walk through
+every setting.</p></div>
+  <h2>Questions</h2>
+<div class="faq">
+  <details class="faq-item">
+    <summary>How do I add my Schoology calendar to Google Calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>In Schoology, click your name at the top right, choose Settings, and enable Share Your Schoology Calendar. Copy the iCal link it shows. On a computer, open Google Calendar, click the plus sign next to Other calendars, choose From URL, paste the link and click Add calendar.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Where is the Schoology iCal feed?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>It is not on the Calendar page. It is in Account Settings, under Share Your Schoology Calendar. Once you enable it, Schoology shows an iCal link you can copy. Some schools turn options off or rename menus, so if you cannot find it, ask your school&#39;s Schoology contact.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Can parents add their child&#39;s Schoology calendar to Google Calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>A parent account has its own Share Your Schoology Calendar setting. PowerSchool&#39;s help does not say whether that link carries the child&#39;s course events, and it varies with school setup. Add it and check. If your child&#39;s assignments are missing, ask your child for the link from their student account.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Why does Schoology say I cannot share my calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>The sharing setting only works if your Schoology calendar has at least one entry. If it is blank, Schoology shows an error. Add a personal event, enable sharing, then delete the event if you want.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Why is my Schoology calendar not updating in Google Calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>A calendar added with From URL is refreshed on Google&#39;s schedule, which Google does not publish and you cannot change. Changes can take several hours to a day. A sync tool such as ICalSync checks the link every few minutes and copies the changes into a calendar you own.</p>
+  </details>
+</div>  <section class="related-posts">
+    <h2>Related guides</h2>
+    <div class="related-list">
+      <a class="related-item" href="/blog/canvas-calendar-google-calendar/">
+        <strong>How to add your Canvas calendar to Google Calendar (and keep it up to date)</strong>
+        <span>Find the Canvas Calendar Feed link, add it to Google Calendar in 2 minutes, and fix slow updates, missing assignments and wrong times.</span>
+      </a>
+      <a class="related-item" href="/blog/brightspace-calendar-google-calendar/">
+        <strong>How to add your Brightspace (D2L) calendar to Google Calendar</strong>
+        <span>Turn on calendar feeds in Brightspace, copy the Subscribe link, add it to Google Calendar, and fix a missing Subscribe button, slow updates and wrong times.</span>
+      </a>
+      <a class="related-item" href="/blog/blackboard-calendar-google-calendar/">
+        <strong>How to add your Blackboard calendar to Google Calendar (Ultra and Original)</strong>
+        <span>Find the Share Calendar link in Blackboard Learn, add it to Google Calendar, and fix slow updates, missing items, wrong times and duplicates.</span>
+      </a>
+      <a class="related-item" href="/blog/moodle-calendar-google-calendar/">
+        <strong>How to add your Moodle calendar to Google Calendar (and keep it in sync)</strong>
+        <span>Get your Moodle calendar URL, add it to Google Calendar, and fix the usual problems: missing export button, short time span, broken link, wrong times.</span>
+      </a>
+    </div>
+  </section>
+  <div class="cta-band inline">
+    <div><h3>Schoology due dates in Google Calendar, minutes after they change</h3><p class="muted">14-day free trial from your first calendar. No credit card.</p></div>
+    <a class="btn btn-primary" href="/apps/icalsync/">Get ICalSync</a>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <p>Don&#39;t Waste Time Futzin&#39; Around! Level Up Your Productivity with our Apps.</p>
+      <div class="footer-social">
+<a href="https://twitter.com/skoudoro" title="X">X</a><a href="https://github.com/skoudoro" title="GH">GH</a><a href="https://www.linkedin.com/in/serge-koudoro" title="in">in</a>      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Apps</h4>
+<a href="/apps/icalsync/">ICalSync</a><a href="/apps/quickreplies/">Quick Replies</a><a href="/apps/dutydesk/">DutyDesk</a><a href="/apps/unlinker/">Unlinker</a><a href="/apps/gapps/">GAPPS</a><a href="/apps/">All apps</a>    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+<a href="/about/">About Us</a><a href="/services/">Scientific software services</a><a href="/partnership/">Partnership</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a>    </div>
+    <div class="footer-col">
+      <h4>Support &amp; Legal</h4>
+<a href="/help/">Help Center</a><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms &amp; Conditions</a>    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; Copyright by Futzs&reg;. All rights reserved. Futzs is a trade name of Serge Koudoro, sole proprietor.</span>
+    <span>Built in Bloomington, IN &middot; <a href="mailto:contact@futzs.com">contact@futzs.com</a></span>
+  </div>
+  <p class="footer-trademarks">Google, Google Workspace, Google Workspace Marketplace, Google Chat, Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides, Google Forms and Apps Script are trademarks of Google LLC. Futzs is not affiliated with or endorsed by Google. Other product names are trademarks of their respective owners.</p>
+</footer><script src="/js/site.js" defer></script>
+</body>
+</html>
