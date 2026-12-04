@@ -36,6 +36,8 @@ policy and terms.
 
 ## Articles
 
+- [iCloud calendar not syncing with Google Calendar? 6 fixes](https://futzs.com/blog/icloud-calendar-not-syncing-google-calendar/): Events from iCloud missing, late or duplicated in Google Calendar? The 6 causes we see most, and how to fix each one in a minute.
+
 - [How to add your Schoology calendar to Google Calendar (for students and parents)](https://futzs.com/blog/schoology-calendar-google-calendar/): Turn on Schoology's iCal link, add it to Google Calendar, and fix the usual problems: missing option, empty calendar errors, slow updates and wrong times.
 
 - [How to create an Apple app-specific password](https://futzs.com/blog/apple-app-specific-password/): Create an app-specific password for your Apple Account in 5 steps, and fix the errors people hit most: no option, password refused, password stopped working.
