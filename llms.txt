@@ -36,6 +36,10 @@ policy and terms.
 
 ## Articles
 
+- [Opsgenie is shutting down: what Google Workspace teams can use instead](https://futzs.com/blog/opsgenie-alternative-google-workspace/): Opsgenie stops on April 5, 2027. If your team used it to run an on-call rotation and route requests, and your team lives in Google Chat, here are your options.
+
+- [How to share an iCloud calendar with someone who uses Google Calendar](https://futzs.com/blog/share-icloud-calendar-with-google-calendar/): iCloud sharing works between Apple Accounts. To share your family or work calendar with someone on Google Calendar, use one of these two ways.
+
 - [iCloud calendar not syncing with Google Calendar? 6 fixes](https://futzs.com/blog/icloud-calendar-not-syncing-google-calendar/): Events from iCloud missing, late or duplicated in Google Calendar? The 6 causes we see most, and how to fix each one in a minute.
 
 - [How to add your Schoology calendar to Google Calendar (for students and parents)](https://futzs.com/blog/schoology-calendar-google-calendar/): Turn on Schoology's iCal link, add it to Google Calendar, and fix the usual problems: missing option, empty calendar errors, slow updates and wrong times.
@@ -50,7 +54,7 @@ policy and terms.
 
 - [How to add your Moodle calendar to Google Calendar (and keep it in sync)](https://futzs.com/blog/moodle-calendar-google-calendar/): Get your Moodle calendar URL, add it to Google Calendar, and fix the usual problems: missing export button, short time span, broken link, wrong times.
 
-- [How to sync your Airbnb and Booking.com calendars with Google Calendar](https://futzs.com/blog/airbnb-booking-calendar-google-calendar/): Put your Airbnb, Booking.com and Vrbo bookings in Google Calendar, block dates across channels, and cut the window where double bookings happen.
+- [How to sync your Airbnb and Booking.com calendars with Google Calendar](https://futzs.com/blog/airbnb-booking-calendar-google-calendar/): Put your Airbnb, Booking.com, Vrbo and Agoda bookings in Google Calendar, block dates across channels, and cut the window where double bookings happen.
 
 - [How to add your iCloud calendar to Google Calendar (and keep it in sync)](https://futzs.com/blog/icloud-calendar-google-calendar/): Put your iPhone or Mac calendar in Google Calendar: a public link, a one-time import, or a private sync with an app-specific password. What each option gets wrong.
 
@@ -58,13 +62,13 @@ policy and terms.
 
 - [Why Futzs sponsors PyCon Togo](https://futzs.com/blog/pycon-togo-2026/): Futzs is a bronze sponsor of PyCon Togo 2026 in Lomé, 28–30 August. Why a small Google Workspace shop puts money into an African Python conference.
 
-- [Why your Google Calendar subscription is not updating](https://futzs.com/blog/calendar-not-updating/): A subscribed iCal calendar showing stale or missing events is usually not broken. The refresh behaviour behind it, and how to tell slow from actually broken.
+- [Why your Google Calendar subscription is not updating](https://futzs.com/blog/calendar-not-updating/): Google refreshes calendars added From URL every few hours to once a day, with no refresh button. A 30-second test tells slow from broken, and how to get updates every few minutes.
 
-- [Syncing an Outlook calendar into Google Calendar](https://futzs.com/blog/outlook-to-google-calendar/): Publish your Outlook or Microsoft 365 calendar as an iCal (.ics) feed, then sync it into Google Calendar. What each option does, and where the delay comes from.
+- [How to sync an Outlook calendar with Google Calendar](https://futzs.com/blog/outlook-to-google-calendar/): Put your Outlook or Microsoft 365 calendar in Google Calendar: sign in with Microsoft, publish an ICS link, or forward invites. Which one stays up to date, and why the From URL way lags.
 
 - [Sharing one iCal feed across a whole team](https://futzs.com/blog/share-ical-feed-with-a-team/): Sending an .ics URL to twelve colleagues gives you twelve subscriptions, each stale at a different moment. Sync it once into a shared Google Calendar instead.
 
-- [Pulling an external calendar into Google Calendar, properly](https://futzs.com/blog/ical-feeds/): Google Calendar refreshes an iCal subscription on its own schedule, often 12 to 24 hours behind. Here is what actually happens, and how realtime iCal sync fixes it.
+- [What is an iCal connection, and why Google Calendar syncs it so slowly](https://futzs.com/blog/ical-feeds/): An iCal connection is a calendar link (.ics) that one app reads from another. What it is, why Google Calendar updates it hours late, and how to sync it every few minutes.
 
 - [Why we build Workspace add-ons in Python](https://futzs.com/blog/python-addons/): Apps Script is the default answer for Workspace add-ons and a fine one. Here is what we gained by moving the add-on layer to Python, and what it cost.
 

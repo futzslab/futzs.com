@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How to sync an Outlook calendar to Google Calendar</title>
-<meta name="description" content="Publish your Outlook or Microsoft 365 calendar as an iCal (.ics) feed, then sync it into Google Calendar. What each option does, and where the delay comes from.">
+<title>Sync Outlook calendar with Google Calendar: 3 ways that work</title>
+<meta name="description" content="Put your Outlook or Microsoft 365 calendar in Google Calendar: sign in with Microsoft, publish an ICS link, or forward invites. Which one stays up to date, and why the From URL way lags.">
 <link rel="canonical" href="https://futzs.com/blog/outlook-to-google-calendar/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta name="author" content="Serge Koudoro">
@@ -13,15 +13,15 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Futzs">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="How to sync an Outlook calendar to Google Calendar">
-<meta property="og:description" content="Publish your Outlook or Microsoft 365 calendar as an iCal (.ics) feed, then sync it into Google Calendar. What each option does, and where the delay comes from.">
+<meta property="og:title" content="Sync Outlook calendar with Google Calendar: 3 ways that work">
+<meta property="og:description" content="Put your Outlook or Microsoft 365 calendar in Google Calendar: sign in with Microsoft, publish an ICS link, or forward invites. Which one stays up to date, and why the From URL way lags.">
 <meta property="og:url" content="https://futzs.com/blog/outlook-to-google-calendar/">
 <meta property="og:image" content="https://futzs.com/images/Calendar-Banner-ICAL-High-Quality.gif">
-<meta property="og:image:alt" content="Syncing an Outlook calendar into Google Calendar">
+<meta property="og:image:alt" content="How to sync an Outlook calendar with Google Calendar">
 <meta property="article:published_time" content="2026-08-12"><meta property="article:author" content="Serge Koudoro">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How to sync an Outlook calendar to Google Calendar">
-<meta name="twitter:description" content="Publish your Outlook or Microsoft 365 calendar as an iCal (.ics) feed, then sync it into Google Calendar. What each option does, and where the delay comes from.">
+<meta name="twitter:title" content="Sync Outlook calendar with Google Calendar: 3 ways that work">
+<meta name="twitter:description" content="Put your Outlook or Microsoft 365 calendar in Google Calendar: sign in with Microsoft, publish an ICS link, or forward invites. Which one stays up to date, and why the From URL way lags.">
 <meta name="twitter:image" content="https://futzs.com/images/Calendar-Banner-ICAL-High-Quality.gif">
 
 <link rel="icon" href="/images/futzs_favicon.png">
@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/main.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://futzs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://futzs.com/blog/"},{"@type":"ListItem","position":3,"name":"Syncing an Outlook calendar into Google Calendar","item":"https://futzs.com/blog/outlook-to-google-calendar/"}]},{"@type":"BlogPosting","headline":"Syncing an Outlook calendar into Google Calendar","description":"Publish your Outlook or Microsoft 365 calendar as an iCal (.ics) feed, then sync it into Google Calendar. What each option does, and where the delay comes from.","url":"https://futzs.com/blog/outlook-to-google-calendar/","mainEntityOfPage":{"@type":"WebPage","@id":"https://futzs.com/blog/outlook-to-google-calendar/"},"publisher":{"@id":"https://futzs.com/#organization"},"inLanguage":"en","datePublished":"2026-08-12","author":{"@type":"Person","name":"Serge Koudoro"},"image":"https://futzs.com/images/Calendar-Banner-ICAL-High-Quality.gif"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://futzs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://futzs.com/blog/"},{"@type":"ListItem","position":3,"name":"How to sync an Outlook calendar with Google Calendar","item":"https://futzs.com/blog/outlook-to-google-calendar/"}]},{"@type":"BlogPosting","headline":"How to sync an Outlook calendar with Google Calendar","description":"Put your Outlook or Microsoft 365 calendar in Google Calendar: sign in with Microsoft, publish an ICS link, or forward invites. Which one stays up to date, and why the From URL way lags.","url":"https://futzs.com/blog/outlook-to-google-calendar/","mainEntityOfPage":{"@type":"WebPage","@id":"https://futzs.com/blog/outlook-to-google-calendar/"},"publisher":{"@id":"https://futzs.com/#organization"},"inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-06","author":{"@type":"Person","name":"Serge Koudoro"},"image":"https://futzs.com/images/Calendar-Banner-ICAL-High-Quality.gif"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I sync my Outlook calendar with Google Calendar?","acceptedAnswer":{"@type":"Answer","text":"Yes. Either publish the Outlook calendar as an ICS link and add it to Google Calendar with \"From URL\" (read-only, refreshed every few hours), or connect your Microsoft account in an add-on such as ICalSync, which copies the events into a Google calendar and keeps them updated every few minutes."}},{"@type":"Question","name":"Why is my Outlook calendar not updating in Google Calendar?","acceptedAnswer":{"@type":"Answer","text":"A calendar added with \"From URL\" is refreshed on Google's own schedule, often several hours apart, and there is no refresh button. Changes in Outlook show up only after Google's next fetch."}},{"@type":"Question","name":"Do I need my IT admin to sync a work Outlook calendar?","acceptedAnswer":{"@type":"Answer","text":"Sometimes. Many Microsoft 365 organisations require an admin to approve an app once before it can read calendars, and some block calendar publishing. If sign-in is refused, ask your admin, or use the published ICS link if publishing is allowed."}},{"@type":"Question","name":"Can ICalSync read my Outlook e-mail?","acceptedAnswer":{"@type":"Answer","text":"No. ICalSync only asks Microsoft for calendar access, never your mailbox."}}]}]}</script>
 <script defer src="https://umami.futzs.com/script.js" data-website-id="d2bf791f-8216-49e3-bc20-667f38af4393" data-domains="futzs.com"></script>
 </head>
 <body>
@@ -75,7 +75,7 @@
 <article class="post">
   <a class="back" href="/blog/">&larr; Blog</a>
   <span class="kicker">Guide · ICalSync</span>
-  <h1>Syncing an Outlook calendar into Google Calendar</h1>
+  <h1>How to sync an Outlook calendar with Google Calendar</h1>
   <div class="post-meta">Serge Koudoro &middot; 5 min read</div>
   <div class="prose flush"><p>Plenty of people live in two calendars at once. A client runs on Microsoft 365,
 your own company runs on Google Workspace, and the only place the two meet is in
@@ -83,6 +83,14 @@ your head — which is exactly where double bookings come from.</p>
 <p>There are three ways to put an Outlook calendar onto a Google Calendar grid.
 They are not equivalent, and the one Microsoft and Google both point you at is
 the weakest of the three.</p>
+<div class="admonition note">
+<p class="admonition-title">The short version</p>
+<p><strong>Sign in with Microsoft in ICalSync</strong> to copy your Outlook calendar into
+Google Calendar and keep it updated every few minutes, with no link to
+publish. If you can&rsquo;t sign in (some work accounts), <strong>publish an ICS link</strong>
+in Outlook and sync that instead. Google&rsquo;s own <strong>From URL</strong> works too, but
+lags by hours and is read-only.</p>
+</div>
 <h2 id="option-1-publish-an-ical-feed-and-subscribe-to-it">Option 1: publish an iCal feed and subscribe to it</h2>
 <p>Outlook can publish a calendar as an iCal (<code>.ics</code>) URL, and Google Calendar can
 subscribe to that URL. This is the documented path and it takes about two minutes
@@ -108,9 +116,19 @@ control.</p>
 <p>It works, and for two or three meetings a week it is genuinely the right answer.
 It does not scale, it misses anything you were not personally invited to, and
 every change on the Outlook side needs the same treatment again.</p>
-<h2 id="option-3-sync-the-feed-into-a-calendar-you-own">Option 3: sync the feed into a calendar you own</h2>
-<p>The third option keeps the iCal feed as the source but stops treating it as a
-subscription. Instead of pointing Google at the URL, an add-on reads the feed,
+<h2 id="option-3-sync-outlook-into-a-calendar-you-own">Option 3: sync Outlook into a calendar you own</h2>
+<p>The third option stops treating Outlook as a subscription. There are two ways
+in, depending on your account.</p>
+<p><strong>Sign in with Microsoft.</strong> In <a href="/apps/icalsync/">ICalSync</a>, pick
+<strong>Outlook / Microsoft 365</strong>, sign in and accept calendar access (never your
+inbox), then choose the Outlook calendar and the Google calendar it should land
+in. Nothing to publish, and it works with Outlook.com, Hotmail and most work or
+school accounts. Some organisations need an IT admin to approve the app once.</p>
+<p><strong>Or use the published link.</strong> If sign-in is blocked, publish the calendar as
+below and paste the <code>.ics</code> link into ICalSync instead of Google&rsquo;s <em>From URL</em> box.</p>
+<p>Either way, the add-on reads the calendar, works out what changed since last
+time, and creates, updates or removes matching events in a Google Calendar that
+belongs to you. Instead of pointing Google at the URL, an add-on reads the feed,
 works out what changed since last time, and creates, updates or removes matching
 events in a Google Calendar that belongs to you.</p>
 <p>The difference shows up in three places:</p>
@@ -125,8 +143,8 @@ events in a Google Calendar that belongs to you.</p>
 <tbody>
 <tr>
 <td>Update speed</td>
-<td>Google&rsquo;s own schedule</td>
-<td>Realtime, as the source changes</td>
+<td>Google&rsquo;s own schedule, often hours</td>
+<td>Every few minutes</td>
 </tr>
 <tr>
 <td>Event ownership</td>
@@ -140,9 +158,8 @@ events in a Google Calendar that belongs to you.</p>
 </tr>
 </tbody>
 </table>
-<p>That is what <a href="/apps/icalsync/">ICalSync</a> does. The setup is the same publish step
-in Outlook; you paste the <code>.ics</code> URL into the add-on instead of into Google&rsquo;s
-<em>From URL</em> box, then pick which of your calendars the events should land in.</p>
+<p>Install <a href="https://workspace.google.com/marketplace/app/icalsync/1001284326178">ICalSync free from the Google Workspace Marketplace</a>
+to try either way.</p>
 <h2 id="getting-the-outlook-feed-url">Getting the Outlook feed URL</h2>
 <p>The exact menu has moved around over the years. As of now:</p>
 <ol>
@@ -160,25 +177,44 @@ and re-publish to rotate the link if it leaks. This applies equally whichever of
 the three options you pick.</p>
 <h2 id="which-one-to-choose">Which one to choose</h2>
 <p>Forward invites if there are only a handful. Subscribe if you only ever look at
-the calendar. Sync if the schedule drives decisions and being a few hours behind
-would cost you something.</p>
+the calendar. Sync, by signing in with Microsoft or with the published link, if
+the schedule drives decisions and being a few hours behind would cost you
+something.</p>
 <p>The <a href="/help/icalsync/">ICalSync setup guide</a> walks through the sync path end to
 end, and <a href="/blog/ical-feeds/">why Google&rsquo;s iCal refresh is so slow</a> explains what
 is happening underneath if you want the longer version.</p></div>
-  <section class="related-posts">
+  <h2>Questions</h2>
+<div class="faq">
+  <details class="faq-item">
+    <summary>Can I sync my Outlook calendar with Google Calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Yes. Either publish the Outlook calendar as an ICS link and add it to Google Calendar with &#34;From URL&#34; (read-only, refreshed every few hours), or connect your Microsoft account in an add-on such as ICalSync, which copies the events into a Google calendar and keeps them updated every few minutes.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Why is my Outlook calendar not updating in Google Calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>A calendar added with &#34;From URL&#34; is refreshed on Google&#39;s own schedule, often several hours apart, and there is no refresh button. Changes in Outlook show up only after Google&#39;s next fetch.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Do I need my IT admin to sync a work Outlook calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Sometimes. Many Microsoft 365 organisations require an admin to approve an app once before it can read calendars, and some block calendar publishing. If sign-in is refused, ask your admin, or use the published ICS link if publishing is allowed.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Can ICalSync read my Outlook e-mail?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>No. ICalSync only asks Microsoft for calendar access, never your mailbox.</p>
+  </details>
+</div>  <section class="related-posts">
     <h2>Related guides</h2>
     <div class="related-list">
       <a class="related-item" href="/blog/calendar-not-updating/">
         <strong>Why your Google Calendar subscription is not updating</strong>
-        <span>A subscribed iCal calendar showing stale or missing events is usually not broken. The refresh behaviour behind it, and how to tell slow from actually broken.</span>
+        <span>Google refreshes calendars added From URL every few hours to once a day, with no refresh button. A 30-second test tells slow from broken, and how to get updates every few minutes.</span>
       </a>
       <a class="related-item" href="/blog/share-ical-feed-with-a-team/">
         <strong>Sharing one iCal feed across a whole team</strong>
         <span>Sending an .ics URL to twelve colleagues gives you twelve subscriptions, each stale at a different moment. Sync it once into a shared Google Calendar instead.</span>
       </a>
       <a class="related-item" href="/blog/ical-feeds/">
-        <strong>Pulling an external calendar into Google Calendar, properly</strong>
-        <span>Google Calendar refreshes an iCal subscription on its own schedule, often 12 to 24 hours behind. Here is what actually happens, and how realtime iCal sync fixes it.</span>
+        <strong>What is an iCal connection, and why Google Calendar syncs it so slowly</strong>
+        <span>An iCal connection is a calendar link (.ics) that one app reads from another. What it is, why Google Calendar updates it hours late, and how to sync it every few minutes.</span>
       </a>
     </div>
   </section>

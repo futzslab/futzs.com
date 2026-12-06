@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opsgenie alternative for Google Workspace teams (2027 shutdown)</title>
+<meta name="description" content="Opsgenie stops on April 5, 2027. If your team used it to run an on-call rotation and route requests, and your team lives in Google Chat, here are your options.">
+<link rel="canonical" href="https://futzs.com/blog/opsgenie-alternative-google-workspace/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Serge Koudoro">
+<meta name="theme-color" content="#b68235">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Futzs">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Opsgenie alternative for Google Workspace teams (2027 shutdown)">
+<meta property="og:description" content="Opsgenie stops on April 5, 2027. If your team used it to run an on-call rotation and route requests, and your team lives in Google Chat, here are your options.">
+<meta property="og:url" content="https://futzs.com/blog/opsgenie-alternative-google-workspace/">
+<meta property="og:image" content="https://futzs.com/images/dutydesk/3-handoff.webp">
+<meta property="og:image:alt" content="Opsgenie is shutting down: what Google Workspace teams can use instead">
+<meta property="article:published_time" content="2026-12-06"><meta property="article:author" content="Serge Koudoro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Opsgenie alternative for Google Workspace teams (2027 shutdown)">
+<meta name="twitter:description" content="Opsgenie stops on April 5, 2027. If your team used it to run an on-call rotation and route requests, and your team lives in Google Chat, here are your options.">
+<meta name="twitter:image" content="https://futzs.com/images/dutydesk/3-handoff.webp">
+
+<link rel="icon" href="/images/futzs_favicon.png">
+<link rel="apple-touch-icon" href="/images/futzs_favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Futzs — Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/main.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://futzs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://futzs.com/blog/"},{"@type":"ListItem","position":3,"name":"Opsgenie is shutting down: what Google Workspace teams can use instead","item":"https://futzs.com/blog/opsgenie-alternative-google-workspace/"}]},{"@type":"BlogPosting","headline":"Opsgenie is shutting down: what Google Workspace teams can use instead","description":"Opsgenie stops on April 5, 2027. If your team used it to run an on-call rotation and route requests, and your team lives in Google Chat, here are your options.","url":"https://futzs.com/blog/opsgenie-alternative-google-workspace/","mainEntityOfPage":{"@type":"WebPage","@id":"https://futzs.com/blog/opsgenie-alternative-google-workspace/"},"publisher":{"@id":"https://futzs.com/#organization"},"inLanguage":"en","datePublished":"2026-12-06","dateModified":"2026-12-06","author":{"@type":"Person","name":"Serge Koudoro"},"image":"https://futzs.com/images/dutydesk/3-handoff.webp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When does Opsgenie stop working?","acceptedAnswer":{"@type":"Answer","text":"Atlassian stopped new Opsgenie sales on June 4, 2025. Support ends on April 5, 2027. After that date Opsgenie is switched off and data that was not moved is deleted."}},{"@type":"Question","name":"Where does Atlassian want Opsgenie customers to go?","acceptedAnswer":{"@type":"Answer","text":"To Jira Service Management, which now includes Opsgenie's on-call features, or to Compass for software teams. Opsgenie has an in-app migration tool under Settings."}},{"@type":"Question","name":"Is DutyDesk a full Opsgenie replacement?","acceptedAnswer":{"@type":"Answer","text":"No. DutyDesk does not take incidents from monitoring tools. It runs the on-call rotation in Google Chat and routes every @DutyDesk request to the person on duty. If that is what your team used Opsgenie for, it covers it."}}]}]}</script>
+<script defer src="https://umami.futzs.com/script.js" data-website-id="d2bf791f-8216-49e3-bc20-667f38af4393" data-domains="futzs.com"></script>
+</head>
+<body>
+<div class="nav-wrap">
+  <div class="nav-shell" data-nav>
+    <div class="nav-row">
+      <a class="nav-brand" href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <div class="nav-links" id="nav-links">
+          <div class="nav-drop">
+            <a class="nav-link" href="/apps/">Apps <span class="caret">&#9662;</span></a>
+            <div class="nav-drop-panel">
+              <a href="/apps/icalsync/">
+                <strong>ICalSync</strong><span>Outlook, iCloud, another Google account, Airbnb, Booking.com or any iCal (.ics) link: ICalSync copies them into Google Calendar, or keeps both sides in step, every few minutes instead of the 8 to 24 hours Google&#39;s own &#34;From URL&#34; takes.</span>
+              </a>
+              <a href="/apps/quickreplies/">
+                <strong>Quick Replies</strong><span>Create shortcuts for the messages you send most often, and send them in any Google Chat conversation with /qr.</span>
+              </a>
+              <a href="/apps/dutydesk/">
+                <strong>DutyDesk</strong><span>Google Chat can&#39;t mention a group. DutyDesk can. It runs your on-call rotation inside the space your team already uses, posts every shift handoff, and turns each @DutyDesk into a request the person on duty can claim, reassign and resolve.</span>
+              </a>
+              <a href="/apps/unlinker/">
+                <strong>Unlinker</strong><span>Some documents must go out without a single clickable link: grant applications, court filings, submissions with a no-hyperlink rule. Unlinker removes the links from a PDF and turns the blue link text black, in two clicks, without leaving Drive.</span>
+              </a>
+              <hr>
+              <a class="nav-drop-all" href="/apps/">All apps &amp; libraries</a>
+            </div>
+          </div>
+          <a class="nav-link" href="/services/">Services</a>
+          <a class="nav-link" href="/partnership/">Partnership</a>
+          <a class="nav-link is-current" href="/blog/">Blog</a>
+          <a class="nav-link" href="/help/">Help</a>
+        <a class="btn btn-pill nav-cta-inline" href="/contact/">Contact</a>
+      </div>
+      <a class="btn btn-pill nav-cta" href="/contact/">Contact</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</div><main id="content">
+<article class="post">
+  <a class="back" href="/blog/">&larr; Blog</a>
+  <span class="kicker">Guide · DutyDesk</span>
+  <h1>Opsgenie is shutting down: what Google Workspace teams can use instead</h1>
+  <div class="post-meta">Serge Koudoro &middot; 4 min read</div>
+  <div class="prose flush"><p>Atlassian is retiring Opsgenie. New sales stopped on <strong>June 4, 2025</strong>, and
+support ends on <strong>April 5, 2027</strong>. After that day Opsgenie is switched off and
+anything you did not move is deleted
+(<a href="https://www.atlassian.com/software/opsgenie">Atlassian</a>).</p>
+<p>Atlassian&rsquo;s answer is to move into
+<a href="https://support.atlassian.com/jira-service-management-cloud/docs/should-i-merge-opsgenie-with-jira-service-management/">Jira Service Management</a>,
+which now carries Opsgenie&rsquo;s on-call features. For a team already in Jira, that
+is the shortest path. For a team that runs on Google Workspace and only opened
+Opsgenie to check who was on call, it is a lot of product to adopt.</p>
+<h2 id="first-which-half-of-opsgenie-did-you-use">First, which half of Opsgenie did you use?</h2>
+<p>Opsgenie did two quite different jobs.</p>
+<p><strong>Incidents from machines.</strong> Monitoring tools sent events to Opsgenie, and it
+woke someone up at 3 a.m. with a phone call. Teams that rely on this need a
+real incident tool: Jira Service Management, PagerDuty, incident.io, Grafana
+OnCall or similar.</p>
+<p><strong>Requests from people.</strong> &ldquo;Who is on support this week?&rdquo;, &ldquo;Who handles the
+printer?&rdquo;, &ldquo;Who can reset my access?&rdquo; Opsgenie held the schedule, and people
+looked it up before writing to the right person. Plenty of small teams bought
+Opsgenie only for this, because its free tier covered five users.</p>
+<p>If your team is in the second group, you need an on-call rotation and a way to
+reach whoever is on it. Nothing else.</p>
+<h2 id="your-options-if-your-team-lives-in-google-workspace">Your options, if your team lives in Google Workspace</h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Good for</th>
+<th>What it costs you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jira Service Management</td>
+<td>Teams already in Jira</td>
+<td>A service desk to set up and learn</td>
+</tr>
+<tr>
+<td>PagerDuty, incident.io</td>
+<td>Incidents from monitoring</td>
+<td>Per-user pricing, another app to open</td>
+</tr>
+<tr>
+<td>A shared spreadsheet</td>
+<td>Two or three people</td>
+<td>Nobody checks it, and it goes stale</td>
+</tr>
+<tr>
+<td>DutyDesk</td>
+<td>Rotation and requests in Google Chat</td>
+<td>One Chat app per team space</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-google-chat-way">The Google Chat way</h2>
+<p>Google Chat can&rsquo;t mention a group. You can&rsquo;t write &ldquo;@support&rdquo; and reach
+whoever is on duty, so people go back to the spreadsheet, or ping the person who
+was on call last week.</p>
+<p>A Chat app, though, can be mentioned. That is what
+<a href="/apps/dutydesk/">DutyDesk</a> is: you add it to your team&rsquo;s space, set the
+rotation once with <code>/dd_setup</code>, and from then on <strong>@DutyDesk</strong> means &ldquo;whoever
+is on duty now&rdquo;.</p>
+<ul>
+<li>Every <strong>@DutyDesk</strong> message becomes a request card in its own thread, with
+  Claim, Reassign and Resolve.</li>
+<li>The rotation hands over by itself, daily, weekly or every two weeks, in your
+  team&rsquo;s timezone, with a heads-up the day before.</li>
+<li>Days off are skipped, and a colleague can cover a few hours or days.</li>
+<li>A request nobody claims is mentioned again after 30 minutes, then handed to
+  the next person in the rotation.</li>
+<li>The rotation comes as a Google Calendar feed, and a side panel shows who is
+  on duty from Gmail, Calendar and Docs.</li>
+</ul>
+<p>It does not take events from monitoring tools and it does not phone anyone.
+That is the trade: less product, and it lives where your team already talks.</p>
+<h2 id="before-april-2027">Before April 2027</h2>
+<ol>
+<li>Write down what your team really did in Opsgenie in the last three months.</li>
+<li>If monitoring sent events there, plan the move to an incident tool now: the
+   migration tool needs an Opsgenie owner who is also a site admin.</li>
+<li>If it was only the rotation and requests, export your schedule and set it up
+   in Chat. The next post walks through it.</li>
+</ol></div>
+  <h2>Questions</h2>
+<div class="faq">
+  <details class="faq-item">
+    <summary>When does Opsgenie stop working?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Atlassian stopped new Opsgenie sales on June 4, 2025. Support ends on April 5, 2027. After that date Opsgenie is switched off and data that was not moved is deleted.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Where does Atlassian want Opsgenie customers to go?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>To Jira Service Management, which now includes Opsgenie&#39;s on-call features, or to Compass for software teams. Opsgenie has an in-app migration tool under Settings.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Is DutyDesk a full Opsgenie replacement?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>No. DutyDesk does not take incidents from monitoring tools. It runs the on-call rotation in Google Chat and routes every @DutyDesk request to the person on duty. If that is what your team used Opsgenie for, it covers it.</p>
+  </details>
+</div>  <div class="cta-band inline">
+    <div><h3>Your rotation, inside Google Chat</h3><p class="muted">21 days free from the Google Workspace Marketplace. No card needed to start.</p></div>
+    <a class="btn btn-primary" href="/apps/dutydesk/">About DutyDesk</a>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <p>Don&#39;t Waste Time Futzin&#39; Around! Level Up Your Productivity with our Apps.</p>
+      <div class="footer-social">
+<a href="https://twitter.com/skoudoro" title="X">X</a><a href="https://github.com/skoudoro" title="GH">GH</a><a href="https://www.linkedin.com/in/serge-koudoro" title="in">in</a>      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Apps</h4>
+<a href="/apps/icalsync/">ICalSync</a><a href="/apps/quickreplies/">Quick Replies</a><a href="/apps/dutydesk/">DutyDesk</a><a href="/apps/unlinker/">Unlinker</a><a href="/apps/gapps/">GAPPS</a><a href="/apps/">All apps</a>    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+<a href="/about/">About Us</a><a href="/services/">Scientific software services</a><a href="/partnership/">Partnership</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a>    </div>
+    <div class="footer-col">
+      <h4>Support &amp; Legal</h4>
+<a href="/help/">Help Center</a><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms &amp; Conditions</a>    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; Copyright by Futzs&reg;. All rights reserved. Futzs is a trade name of Serge Koudoro, sole proprietor.</span>
+    <span>Built in Bloomington, IN &middot; <a href="mailto:contact@futzs.com">contact@futzs.com</a></span>
+  </div>
+  <p class="footer-trademarks">Google, Google Workspace, Google Workspace Marketplace, Google Chat, Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides, Google Forms and Apps Script are trademarks of Google LLC. Futzs is not affiliated with or endorsed by Google. Other product names are trademarks of their respective owners.</p>
+</footer><script src="/js/site.js" defer></script>
+</body>
+</html>
