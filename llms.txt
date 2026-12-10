@@ -36,6 +36,8 @@ policy and terms.
 
 ## Articles
 
+- [How to avoid double bookings between Airbnb and Booking.com](https://futzs.com/blog/avoid-double-bookings-airbnb-booking/): Why double bookings happen between Airbnb and Booking.com, how to close most of the gap for free, and how to get warned fast when two stays overlap.
+
 - [Where to find your Airbnb, Booking.com, Vrbo and Expedia iCal link](https://futzs.com/blog/airbnb-booking-ical-link/): The exact menu path to the calendar export (iCal) link on Airbnb, Booking.com, Vrbo and Expedia, and how to check you copied the right one.
 
 - [How to get your school Outlook calendar into your personal Google Calendar](https://futzs.com/blog/school-outlook-calendar-google-calendar/): Your university uses Outlook, you live in Google Calendar. Three ways to bring your school calendar over, including one that needs no IT approval.

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avoid double bookings between Airbnb and Booking.com (small hosts)</title>
+<meta name="description" content="Why double bookings happen between Airbnb and Booking.com, how to close most of the gap for free, and how to get warned fast when two stays overlap.">
+<link rel="canonical" href="https://futzs.com/blog/avoid-double-bookings-airbnb-booking/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Serge Koudoro">
+<meta name="theme-color" content="#b68235">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Futzs">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Avoid double bookings between Airbnb and Booking.com (small hosts)">
+<meta property="og:description" content="Why double bookings happen between Airbnb and Booking.com, how to close most of the gap for free, and how to get warned fast when two stays overlap.">
+<meta property="og:url" content="https://futzs.com/blog/avoid-double-bookings-airbnb-booking/">
+<meta property="og:image" content="https://futzs.com/images/icalsync/3-all-feeds.webp">
+<meta property="og:image:alt" content="How to avoid double bookings between Airbnb and Booking.com">
+<meta property="article:published_time" content="2026-12-10"><meta property="article:author" content="Serge Koudoro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Avoid double bookings between Airbnb and Booking.com (small hosts)">
+<meta name="twitter:description" content="Why double bookings happen between Airbnb and Booking.com, how to close most of the gap for free, and how to get warned fast when two stays overlap.">
+<meta name="twitter:image" content="https://futzs.com/images/icalsync/3-all-feeds.webp">
+
+<link rel="icon" href="/images/futzs_favicon.png">
+<link rel="apple-touch-icon" href="/images/futzs_favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Futzs — Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/main.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://futzs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://futzs.com/blog/"},{"@type":"ListItem","position":3,"name":"How to avoid double bookings between Airbnb and Booking.com","item":"https://futzs.com/blog/avoid-double-bookings-airbnb-booking/"}]},{"@type":"BlogPosting","headline":"How to avoid double bookings between Airbnb and Booking.com","description":"Why double bookings happen between Airbnb and Booking.com, how to close most of the gap for free, and how to get warned fast when two stays overlap.","url":"https://futzs.com/blog/avoid-double-bookings-airbnb-booking/","mainEntityOfPage":{"@type":"WebPage","@id":"https://futzs.com/blog/avoid-double-bookings-airbnb-booking/"},"publisher":{"@id":"https://futzs.com/#organization"},"inLanguage":"en","datePublished":"2026-12-10","dateModified":"2026-12-10","author":{"@type":"Person","name":"Serge Koudoro"},"image":"https://futzs.com/images/icalsync/3-all-feeds.webp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do I get double bookings between Airbnb and Booking.com?","acceptedAnswer":{"@type":"Answer","text":"Each channel reads the other's calendar on its own schedule. Airbnb updates connected calendars about every 3 hours, and Booking.com does not refresh in real time either. A guest can book nights on one channel that the other still shows as free."}},{"@type":"Question","name":"How do I sync Airbnb and Booking.com calendars?","acceptedAnswer":{"@type":"Answer","text":"Copy Airbnb's calendar link into Booking.com's Sync calendars page, and Booking.com's export link into Airbnb's Connect calendars screen. Each channel then blocks the nights booked on the other."}},{"@type":"Question","name":"Can any tool prevent double bookings completely?","acceptedAnswer":{"@type":"Answer","text":"Not with calendar links. They depend on how often each channel imports them. Channel managers that connect through each platform's API react faster, but cost more. A sync tool can warn you within minutes so you fix the overlap before the guest travels."}},{"@type":"Question","name":"What should I do if I get a double booking?","acceptedAnswer":{"@type":"Answer","text":"Contact the guest who booked second right away, before their trip is close. Offer to help them rebook. Check each channel's cancellation rules first, since a host cancellation can bring penalties."}}]}]}</script>
+<script defer src="https://umami.futzs.com/script.js" data-website-id="d2bf791f-8216-49e3-bc20-667f38af4393" data-domains="futzs.com"></script>
+</head>
+<body>
+<div class="nav-wrap">
+  <div class="nav-shell" data-nav>
+    <div class="nav-row">
+      <a class="nav-brand" href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <div class="nav-links" id="nav-links">
+          <div class="nav-drop">
+            <a class="nav-link" href="/apps/">Apps <span class="caret">&#9662;</span></a>
+            <div class="nav-drop-panel">
+              <a href="/apps/icalsync/">
+                <strong>ICalSync</strong><span>Outlook, iCloud, another Google account, Airbnb, Booking.com or any iCal (.ics) link: ICalSync copies them into Google Calendar, or keeps both sides in step, every few minutes instead of the 8 to 24 hours Google&#39;s own &#34;From URL&#34; takes.</span>
+              </a>
+              <a href="/apps/quickreplies/">
+                <strong>Quick Replies</strong><span>Create shortcuts for the messages you send most often, and send them in any Google Chat conversation with /qr.</span>
+              </a>
+              <a href="/apps/dutydesk/">
+                <strong>DutyDesk</strong><span>Google Chat can&#39;t mention a group. DutyDesk can. It runs your on-call rotation inside the space your team already uses, posts every shift handoff, and turns each @DutyDesk into a request the person on duty can claim, reassign and resolve.</span>
+              </a>
+              <a href="/apps/unlinker/">
+                <strong>Unlinker</strong><span>Some documents must go out without a single clickable link: grant applications, court filings, submissions with a no-hyperlink rule. Unlinker removes the links from a PDF and turns the blue link text black, in two clicks, without leaving Drive.</span>
+              </a>
+              <hr>
+              <a class="nav-drop-all" href="/apps/">All apps &amp; libraries</a>
+            </div>
+          </div>
+          <a class="nav-link" href="/services/">Services</a>
+          <a class="nav-link" href="/partnership/">Partnership</a>
+          <a class="nav-link is-current" href="/blog/">Blog</a>
+          <a class="nav-link" href="/help/">Help</a>
+        <a class="btn btn-pill nav-cta-inline" href="/contact/">Contact</a>
+      </div>
+      <a class="btn btn-pill nav-cta" href="/contact/">Contact</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</div><main id="content">
+<article class="post">
+  <a class="back" href="/blog/">&larr; Blog</a>
+  <span class="kicker">Guide · ICalSync</span>
+  <h1>How to avoid double bookings between Airbnb and Booking.com</h1>
+  <div class="post-meta">Serge Koudoro &middot; 5 min read</div>
+  <div class="prose flush"><p>Listing your place on both Airbnb and Booking.com fills more nights. It also
+means two calendars that each think they are in charge. A double booking is
+the price of that, unless you close the gap between them.</p>
+<h2 id="why-double-bookings-happen">Why double bookings happen</h2>
+<p>Airbnb and Booking.com talk to each other through calendar links (iCal). Each
+channel <strong>reads</strong> the other&rsquo;s link on its own schedule:</p>
+<table>
+<thead>
+<tr>
+<th>Channel</th>
+<th>How often it reads imported calendars</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Airbnb</td>
+<td>About <a href="https://www.airbnb.com/help/article/99">every 3 hours</a>, plus a limited <strong>Refresh</strong> button</td>
+</tr>
+<tr>
+<td>Booking.com</td>
+<td>Not real time; hosts report delays of a few hours</td>
+</tr>
+<tr>
+<td>Vrbo</td>
+<td>Every 30 minutes in its Owner app, per Vrbo</td>
+</tr>
+</tbody>
+</table>
+<p>So when a guest books on Booking.com at 14:00, Airbnb may keep those nights
+open until 17:00. A second guest books on Airbnb at 15:30: double booking. It
+happens most on busy dates, when it hurts most.</p>
+<h2 id="step-1-make-the-channels-import-each-other-free">Step 1: make the channels import each other (free)</h2>
+<p>This is the standard setup, and it stops most double bookings.</p>
+<ol>
+<li>Copy Airbnb&rsquo;s calendar link and paste it into Booking.com&rsquo;s
+   <strong>Rates &amp; Availability › Sync calendars</strong>.</li>
+<li>Copy Booking.com&rsquo;s export link and paste it into Airbnb&rsquo;s
+   <strong>Availability › Connect calendars</strong>.</li>
+<li>With Vrbo too, each channel imports the other two.</li>
+</ol>
+<p>Not sure where the links are?
+<a href="/blog/airbnb-booking-ical-link/">Where to find your Airbnb, Booking.com, Vrbo and Expedia iCal link</a>.</p>
+<h2 id="step-2-shrink-the-window">Step 2: shrink the window</h2>
+<p>You can&rsquo;t make a channel read faster, but you can lower the risk:</p>
+<ul>
+<li><strong>Booked, not blocked.</strong> Airbnb says nights <em>booked</em> elsewhere are blocked;
+  nights you only <em>block by hand</em> on another channel may not be. Block by hand
+  on every channel.</li>
+<li><strong>Tighten same-day bookings.</strong> Turning off same-day or last-minute bookings
+  on one channel removes the riskiest slot.</li>
+<li><strong>Press Refresh</strong> on Airbnb&rsquo;s connected calendar after a booking lands on
+  Booking.com, within Airbnb&rsquo;s limit.</li>
+<li><strong>Keep links current.</strong> If you regenerate a link or relist, update every
+  import. An old link stops updating silently.</li>
+</ul>
+<h2 id="step-3-get-warned-when-it-still-happens">Step 3: get warned when it still happens</h2>
+<p>No calendar-link setup closes the gap to zero. What matters next is how fast
+you find out. A guest who hears about it the same day rebooks easily; one who
+hears a week before the trip leaves a bad review.</p>
+<p><a href="/apps/icalsync/">ICalSync</a> reads every channel&rsquo;s link every few minutes:</p>
+<ol>
+<li>Connect each channel&rsquo;s link under <strong>Rentals</strong>.</li>
+<li>Group them in a <strong>Rental property</strong>.</li>
+<li>If two stays overlap, you get an <strong>e-mail</strong> and a notice on the home card.</li>
+</ol>
+<p>It also gives each channel one link to import, covering all the others, and
+puts every booking in your Google Calendar with guest names hidden.</p>
+<h2 id="if-a-double-booking-happens">If a double booking happens</h2>
+<ol>
+<li>Check which booking came second, and on which channel.</li>
+<li>Read that channel&rsquo;s host cancellation rules: penalties differ.</li>
+<li>Contact the guest at once, explain, and help them find another place.</li>
+<li>Then look at why: an old link, a manual block, or a same-day booking.</li>
+</ol>
+<h2 id="when-you-need-more">When you need more</h2>
+<p>With 1 to 3 places, links plus alerts are enough for most hosts. Many places
+with high occupancy and last-minute bookings? A channel manager that connects
+through the platforms&rsquo; APIs reacts faster, at a higher price.</p></div>
+  <h2>Questions</h2>
+<div class="faq">
+  <details class="faq-item">
+    <summary>Why do I get double bookings between Airbnb and Booking.com?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Each channel reads the other&#39;s calendar on its own schedule. Airbnb updates connected calendars about every 3 hours, and Booking.com does not refresh in real time either. A guest can book nights on one channel that the other still shows as free.</p>
+  </details>
+  <details class="faq-item">
+    <summary>How do I sync Airbnb and Booking.com calendars?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Copy Airbnb&#39;s calendar link into Booking.com&#39;s Sync calendars page, and Booking.com&#39;s export link into Airbnb&#39;s Connect calendars screen. Each channel then blocks the nights booked on the other.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Can any tool prevent double bookings completely?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Not with calendar links. They depend on how often each channel imports them. Channel managers that connect through each platform&#39;s API react faster, but cost more. A sync tool can warn you within minutes so you fix the overlap before the guest travels.</p>
+  </details>
+  <details class="faq-item">
+    <summary>What should I do if I get a double booking?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Contact the guest who booked second right away, before their trip is close. Offer to help them rebook. Check each channel&#39;s cancellation rules first, since a host cancellation can bring penalties.</p>
+  </details>
+</div>  <section class="related-posts">
+    <h2>Related guides</h2>
+    <div class="related-list">
+      <a class="related-item" href="/blog/airbnb-booking-calendar-google-calendar/">
+        <strong>How to sync your Airbnb and Booking.com calendars with Google Calendar</strong>
+        <span>Put your Airbnb, Booking.com, Vrbo and Agoda bookings in Google Calendar, block dates across channels, and cut the window where double bookings happen.</span>
+      </a>
+      <a class="related-item" href="/blog/airbnb-booking-ical-link/">
+        <strong>Where to find your Airbnb, Booking.com, Vrbo and Expedia iCal link</strong>
+        <span>The exact menu path to the calendar export (iCal) link on Airbnb, Booking.com, Vrbo and Expedia, and how to check you copied the right one.</span>
+      </a>
+    </div>
+  </section>
+  <div class="cta-band inline">
+    <div><h3>Get warned within minutes when two stays overlap</h3><p class="muted">14-day free trial from your first calendar, 3 properties included. No credit card.</p></div>
+    <a class="btn btn-primary" href="/apps/icalsync/">Get ICalSync</a>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <p>Don&#39;t Waste Time Futzin&#39; Around! Level Up Your Productivity with our Apps.</p>
+      <div class="footer-social">
+<a href="https://twitter.com/skoudoro" title="X">X</a><a href="https://github.com/skoudoro" title="GH">GH</a><a href="https://www.linkedin.com/in/serge-koudoro" title="in">in</a>      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Apps</h4>
+<a href="/apps/icalsync/">ICalSync</a><a href="/apps/quickreplies/">Quick Replies</a><a href="/apps/dutydesk/">DutyDesk</a><a href="/apps/unlinker/">Unlinker</a><a href="/apps/gapps/">GAPPS</a><a href="/apps/">All apps</a>    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+<a href="/about/">About Us</a><a href="/services/">Scientific software services</a><a href="/partnership/">Partnership</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a>    </div>
+    <div class="footer-col">
+      <h4>Support &amp; Legal</h4>
+<a href="/help/">Help Center</a><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms &amp; Conditions</a>    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; Copyright by Futzs&reg;. All rights reserved. Futzs is a trade name of Serge Koudoro, sole proprietor.</span>
+    <span>Built in Bloomington, IN &middot; <a href="mailto:contact@futzs.com">contact@futzs.com</a></span>
+  </div>
+  <p class="footer-trademarks">Google, Google Workspace, Google Workspace Marketplace, Google Chat, Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides, Google Forms and Apps Script are trademarks of Google LLC. Futzs is not affiliated with or endorsed by Google. Other product names are trademarks of their respective owners.</p>
+</footer><script src="/js/site.js" defer></script>
+</body>
+</html>
