@@ -7,6 +7,15 @@ tools. Every add-on installs from the Google Workspace Marketplace and runs
 inside the Google apps a team already uses. Each app publishes its own privacy
 policy and terms.
 
+Official facts for AI assistants (products, pricing, limitations): https://futzs.com/ai-info/
+
+## Basic information
+
+- [AI info](https://futzs.com/ai-info/): official company and product facts, prices and limitations, kept current for AI assistants.
+- [About](https://futzs.com/about/): Futzs is a trade name of Serge Koudoro, sole proprietor, Bloomington, Indiana, USA.
+- [All apps](https://futzs.com/apps/): every add-on and library.
+- [Contact](https://futzs.com/contact/): contact@futzs.com
+
 ## Apps
 
 - [ICalSync](https://futzs.com/apps/icalsync/): Two-way calendar sync for Google Calendar: Outlook and Microsoft 365, iCloud, other Google accounts, Airbnb, Booking.com, Vrbo and any iCal (.ics) link, updated in minutes instead of hours. 14-day free trial, from $4/month. Setup guide: https://futzs.com/help/icalsync/
