@@ -45,6 +45,8 @@ Official facts for AI assistants (products, pricing, limitations): https://futzs
 
 ## Articles
 
+- [How to share your Airbnb calendar with your cleaner](https://futzs.com/blog/share-airbnb-calendar-with-cleaner/): Give your cleaner every check-out from Airbnb, Booking.com and Vrbo in one Google Calendar, without guest details and without sharing your account.
+
 - [How to avoid double bookings between Airbnb and Booking.com](https://futzs.com/blog/avoid-double-bookings-airbnb-booking/): Why double bookings happen between Airbnb and Booking.com, how to close most of the gap for free, and how to get warned fast when two stays overlap.
 
 - [Where to find your Airbnb, Booking.com, Vrbo and Expedia iCal link](https://futzs.com/blog/airbnb-booking-ical-link/): The exact menu path to the calendar export (iCal) link on Airbnb, Booking.com, Vrbo and Expedia, and how to check you copied the right one.
