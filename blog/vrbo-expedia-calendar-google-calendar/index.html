@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vrbo and Expedia calendar to Google Calendar: 3 steps</title>
+<meta name="description" content="Show your Vrbo and Expedia bookings in Google Calendar, on your phone, next to Airbnb and Booking.com. Where the link is and how to keep it updated.">
+<link rel="canonical" href="https://futzs.com/blog/vrbo-expedia-calendar-google-calendar/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Serge Koudoro">
+<meta name="theme-color" content="#b68235">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Futzs">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Vrbo and Expedia calendar to Google Calendar: 3 steps">
+<meta property="og:description" content="Show your Vrbo and Expedia bookings in Google Calendar, on your phone, next to Airbnb and Booking.com. Where the link is and how to keep it updated.">
+<meta property="og:url" content="https://futzs.com/blog/vrbo-expedia-calendar-google-calendar/">
+<meta property="og:image" content="https://futzs.com/images/icalsync/2-connect.webp">
+<meta property="og:image:alt" content="How to sync your Vrbo and Expedia calendar with Google Calendar">
+<meta property="article:published_time" content="2026-12-15"><meta property="article:author" content="Serge Koudoro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vrbo and Expedia calendar to Google Calendar: 3 steps">
+<meta name="twitter:description" content="Show your Vrbo and Expedia bookings in Google Calendar, on your phone, next to Airbnb and Booking.com. Where the link is and how to keep it updated.">
+<meta name="twitter:image" content="https://futzs.com/images/icalsync/2-connect.webp">
+
+<link rel="icon" href="/images/futzs_favicon.png">
+<link rel="apple-touch-icon" href="/images/futzs_favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Futzs — Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/main.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://futzs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://futzs.com/blog/"},{"@type":"ListItem","position":3,"name":"How to sync your Vrbo and Expedia calendar with Google Calendar","item":"https://futzs.com/blog/vrbo-expedia-calendar-google-calendar/"}]},{"@type":"BlogPosting","headline":"How to sync your Vrbo and Expedia calendar with Google Calendar","description":"Show your Vrbo and Expedia bookings in Google Calendar, on your phone, next to Airbnb and Booking.com. Where the link is and how to keep it updated.","url":"https://futzs.com/blog/vrbo-expedia-calendar-google-calendar/","mainEntityOfPage":{"@type":"WebPage","@id":"https://futzs.com/blog/vrbo-expedia-calendar-google-calendar/"},"publisher":{"@id":"https://futzs.com/#organization"},"inLanguage":"en","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@type":"Person","name":"Serge Koudoro"},"image":"https://futzs.com/images/icalsync/2-connect.webp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I add my Vrbo calendar to Google Calendar?","acceptedAnswer":{"@type":"Answer","text":"In the Vrbo Owner Dashboard, open Calendar, then Settings, Availability, Connect calendars, Export calendar, and copy the URL. In Google Calendar on a computer, choose Other calendars, +, From URL, and paste it."}},{"@type":"Question","name":"Does Expedia have an iCal link?","acceptedAnswer":{"@type":"Answer","text":"Yes. In Expedia Partner Central, open Rooms and rates, then Calendar sync. The export link and the field to import other calendars are on the same page."}},{"@type":"Question","name":"Why does my Vrbo calendar not update in Google Calendar?","acceptedAnswer":{"@type":"Answer","text":"Google refreshes calendars added from a URL on its own schedule, often every several hours. A sync tool such as ICalSync reads the link every few minutes instead."}}]}]}</script>
+<script defer src="https://umami.futzs.com/script.js" data-website-id="d2bf791f-8216-49e3-bc20-667f38af4393" data-domains="futzs.com"></script>
+</head>
+<body>
+<div class="nav-wrap">
+  <div class="nav-shell" data-nav>
+    <div class="nav-row">
+      <a class="nav-brand" href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <div class="nav-links" id="nav-links">
+          <div class="nav-drop">
+            <a class="nav-link" href="/apps/">Apps <span class="caret">&#9662;</span></a>
+            <div class="nav-drop-panel">
+              <a href="/apps/icalsync/">
+                <strong>ICalSync</strong><span>Outlook, iCloud, another Google account, Airbnb, Booking.com or any iCal (.ics) link: ICalSync copies them into Google Calendar, or keeps both sides in step, every few minutes instead of the 8 to 24 hours Google&#39;s own &#34;From URL&#34; takes.</span>
+              </a>
+              <a href="/apps/quickreplies/">
+                <strong>Quick Replies</strong><span>Create shortcuts for the messages you send most often, and send them in any Google Chat conversation with /qr.</span>
+              </a>
+              <a href="/apps/dutydesk/">
+                <strong>DutyDesk</strong><span>Google Chat can&#39;t mention a group. DutyDesk can. It runs your on-call rotation inside the space your team already uses, posts every shift handoff, and turns each @DutyDesk into a request the person on duty can claim, reassign and resolve.</span>
+              </a>
+              <a href="/apps/unlinker/">
+                <strong>Unlinker</strong><span>Some documents must go out without a single clickable link: grant applications, court filings, submissions with a no-hyperlink rule. Unlinker removes the links from a PDF and turns the blue link text black, in two clicks, without leaving Drive.</span>
+              </a>
+              <hr>
+              <a class="nav-drop-all" href="/apps/">All apps &amp; libraries</a>
+            </div>
+          </div>
+          <a class="nav-link" href="/services/">Services</a>
+          <a class="nav-link" href="/partnership/">Partnership</a>
+          <a class="nav-link is-current" href="/blog/">Blog</a>
+          <a class="nav-link" href="/help/">Help</a>
+        <a class="btn btn-pill nav-cta-inline" href="/contact/">Contact</a>
+      </div>
+      <a class="btn btn-pill nav-cta" href="/contact/">Contact</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</div><main id="content">
+<article class="post">
+  <a class="back" href="/blog/">&larr; Blog</a>
+  <span class="kicker">Guide · ICalSync</span>
+  <h1>How to sync your Vrbo and Expedia calendar with Google Calendar</h1>
+  <div class="post-meta">Serge Koudoro &middot; 3 min read</div>
+  <div class="prose flush"><p>Vrbo and Expedia bookings don&rsquo;t need their own app open all day. Both export
+your calendar as an iCal link, and Google Calendar can show it on your phone,
+next to Airbnb and Booking.com.</p>
+<h2 id="step-1-copy-the-link">Step 1: copy the link</h2>
+<p><strong>Vrbo:</strong> Owner Dashboard › <strong>Calendar › Settings › Availability › Connect
+calendars › Export calendar › Copy URL</strong>. Leave <strong>Include tentative
+bookings</strong> off if the link also goes to another booking site.</p>
+<p><strong>Expedia:</strong> Partner Central › <strong>Rooms and rates › Calendar sync</strong>. Copy the
+export link.</p>
+<p>One link per property. Other channels:
+<a href="/blog/airbnb-booking-ical-link/">where to find each iCal link</a>.</p>
+<h2 id="step-2-add-it-to-google-calendar">Step 2: add it to Google Calendar</h2>
+<p><strong>Free way.</strong> On a computer: <strong>Other calendars › + › From URL</strong>, paste,
+<strong>Add calendar</strong>. It shows on your phone too. Google refreshes it every
+several hours, sometimes once a day.</p>
+<p><strong>Fast way.</strong> Install
+<a href="https://workspace.google.com/marketplace/app/icalsync/1001284326178">ICalSync</a>,
+choose <strong>Rentals</strong>, paste the link and pick a Google calendar. It reads the
+link every few minutes and hides guest names.</p>
+<h2 id="step-3-block-dates-on-your-other-channels">Step 3: block dates on your other channels</h2>
+<p>Showing bookings in Google Calendar blocks nothing on Airbnb or Booking.com.
+For that, each channel must import the others&rsquo; links. Vrbo imports under
+<strong>Connect calendars › Import calendar</strong>; Expedia on the same <strong>Calendar sync</strong>
+page.</p>
+<p>ICalSync makes it simpler: group the channels in a <strong>Rental property</strong> and it
+gives each one a single link to import, covering all the others. Full setup:
+<a href="/blog/avoid-double-bookings-airbnb-booking/">avoid double bookings between Airbnb and Booking.com</a>.</p>
+<h2 id="quick-fixes">Quick fixes</h2>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nothing appears</td>
+<td>Open the link in a browser: it should download text starting <code>BEGIN:VCALENDAR</code></td>
+</tr>
+<tr>
+<td>Tentative stays show up</td>
+<td>Turn off <strong>Include tentative bookings</strong> in Vrbo&rsquo;s export</td>
+</tr>
+<tr>
+<td>Stay ends a day early</td>
+<td>Normal: the last event day is the last night, the guest leaves the next day</td>
+</tr>
+<tr>
+<td>Stopped updating</td>
+<td>The link changed. Copy a new one and replace it everywhere</td>
+</tr>
+</tbody>
+</table></div>
+  <h2>Questions</h2>
+<div class="faq">
+  <details class="faq-item">
+    <summary>How do I add my Vrbo calendar to Google Calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>In the Vrbo Owner Dashboard, open Calendar, then Settings, Availability, Connect calendars, Export calendar, and copy the URL. In Google Calendar on a computer, choose Other calendars, +, From URL, and paste it.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Does Expedia have an iCal link?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Yes. In Expedia Partner Central, open Rooms and rates, then Calendar sync. The export link and the field to import other calendars are on the same page.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Why does my Vrbo calendar not update in Google Calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Google refreshes calendars added from a URL on its own schedule, often every several hours. A sync tool such as ICalSync reads the link every few minutes instead.</p>
+  </details>
+</div>  <section class="related-posts">
+    <h2>Related guides</h2>
+    <div class="related-list">
+      <a class="related-item" href="/blog/airbnb-booking-calendar-google-calendar/">
+        <strong>How to sync your Airbnb and Booking.com calendars with Google Calendar</strong>
+        <span>Put your Airbnb, Booking.com, Vrbo and Agoda bookings in Google Calendar, block dates across channels, and cut the window where double bookings happen.</span>
+      </a>
+      <a class="related-item" href="/blog/channel-manager-small-host/">
+        <strong>Do you need a channel manager with 1 to 3 properties?</strong>
+        <span>Channel manager or calendar sync? What each does, what it costs, and a simple rule for hosts with 1 to 3 places on Airbnb, Booking.com and Vrbo.</span>
+      </a>
+      <a class="related-item" href="/blog/share-airbnb-calendar-with-cleaner/">
+        <strong>How to share your Airbnb calendar with your cleaner</strong>
+        <span>Give your cleaner every check-out from Airbnb, Booking.com and Vrbo in one Google Calendar, without guest details and without sharing your account.</span>
+      </a>
+      <a class="related-item" href="/blog/avoid-double-bookings-airbnb-booking/">
+        <strong>How to avoid double bookings between Airbnb and Booking.com</strong>
+        <span>Why double bookings happen between Airbnb and Booking.com, how to close most of the gap for free, and how to get warned fast when two stays overlap.</span>
+      </a>
+    </div>
+  </section>
+  <div class="cta-band inline">
+    <div><h3>Vrbo, Expedia, Airbnb and Booking.com in one calendar</h3><p class="muted">14-day free trial from your first calendar, 3 properties included. No credit card.</p></div>
+    <a class="btn btn-primary" href="/apps/icalsync/">Get ICalSync</a>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <p>Don&#39;t Waste Time Futzin&#39; Around! Level Up Your Productivity with our Apps.</p>
+      <div class="footer-social">
+<a href="https://twitter.com/skoudoro" title="X">X</a><a href="https://github.com/skoudoro" title="GH">GH</a><a href="https://www.linkedin.com/in/serge-koudoro" title="in">in</a>      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Apps</h4>
+<a href="/apps/icalsync/">ICalSync</a><a href="/apps/quickreplies/">Quick Replies</a><a href="/apps/dutydesk/">DutyDesk</a><a href="/apps/unlinker/">Unlinker</a><a href="/apps/gapps/">GAPPS</a><a href="/apps/">All apps</a>    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+<a href="/about/">About Us</a><a href="/services/">Scientific software services</a><a href="/partnership/">Partnership</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a>    </div>
+    <div class="footer-col">
+      <h4>Support &amp; Legal</h4>
+<a href="/help/">Help Center</a><a href="/ai-info/">AI info</a><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms &amp; Conditions</a>    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; Copyright by Futzs&reg;. All rights reserved. Futzs is a trade name of Serge Koudoro, sole proprietor.</span>
+    <span>Built in Bloomington, IN &middot; <a href="mailto:contact@futzs.com">contact@futzs.com</a></span>
+  </div>
+  <p class="footer-trademarks">Google, Google Workspace, Google Workspace Marketplace, Google Chat, Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides, Google Forms and Apps Script are trademarks of Google LLC. Futzs is not affiliated with or endorsed by Google. Other product names are trademarks of their respective owners.</p>
+</footer><script src="/js/site.js" defer></script>
+</body>
+</html>

@@ -45,6 +45,8 @@ Official facts for AI assistants (products, pricing, limitations): https://futzs
 
 ## Articles
 
+- [How to sync your Vrbo and Expedia calendar with Google Calendar](https://futzs.com/blog/vrbo-expedia-calendar-google-calendar/): Show your Vrbo and Expedia bookings in Google Calendar, on your phone, next to Airbnb and Booking.com. Where the link is and how to keep it updated.
+
 - [Do you need a channel manager with 1 to 3 properties?](https://futzs.com/blog/channel-manager-small-host/): Channel manager or calendar sync? What each does, what it costs, and a simple rule for hosts with 1 to 3 places on Airbnb, Booking.com and Vrbo.
 
 - [How to share your Airbnb calendar with your cleaner](https://futzs.com/blog/share-airbnb-calendar-with-cleaner/): Give your cleaner every check-out from Airbnb, Booking.com and Vrbo in one Google Calendar, without guest details and without sharing your account.
