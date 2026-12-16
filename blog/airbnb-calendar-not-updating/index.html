@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airbnb calendar not syncing or updating: 6 causes and fixes</title>
+<meta name="description" content="Your Airbnb calendar is not syncing with Booking.com, Vrbo or Google Calendar? The 6 usual causes, how to check each one, and how to fix it.">
+<link rel="canonical" href="https://futzs.com/blog/airbnb-calendar-not-updating/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Serge Koudoro">
+<meta name="theme-color" content="#b68235">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Futzs">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Airbnb calendar not syncing or updating: 6 causes and fixes">
+<meta property="og:description" content="Your Airbnb calendar is not syncing with Booking.com, Vrbo or Google Calendar? The 6 usual causes, how to check each one, and how to fix it.">
+<meta property="og:url" content="https://futzs.com/blog/airbnb-calendar-not-updating/">
+<meta property="og:image" content="https://futzs.com/images/icalsync/5-faster.webp">
+<meta property="og:image:alt" content="Airbnb calendar not updating: why, and how to fix it">
+<meta property="article:published_time" content="2026-12-16"><meta property="article:author" content="Serge Koudoro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Airbnb calendar not syncing or updating: 6 causes and fixes">
+<meta name="twitter:description" content="Your Airbnb calendar is not syncing with Booking.com, Vrbo or Google Calendar? The 6 usual causes, how to check each one, and how to fix it.">
+<meta name="twitter:image" content="https://futzs.com/images/icalsync/5-faster.webp">
+
+<link rel="icon" href="/images/futzs_favicon.png">
+<link rel="apple-touch-icon" href="/images/futzs_favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Futzs — Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/main.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://futzs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://futzs.com/blog/"},{"@type":"ListItem","position":3,"name":"Airbnb calendar not updating: why, and how to fix it","item":"https://futzs.com/blog/airbnb-calendar-not-updating/"}]},{"@type":"BlogPosting","headline":"Airbnb calendar not updating: why, and how to fix it","description":"Your Airbnb calendar is not syncing with Booking.com, Vrbo or Google Calendar? The 6 usual causes, how to check each one, and how to fix it.","url":"https://futzs.com/blog/airbnb-calendar-not-updating/","mainEntityOfPage":{"@type":"WebPage","@id":"https://futzs.com/blog/airbnb-calendar-not-updating/"},"publisher":{"@id":"https://futzs.com/#organization"},"inLanguage":"en","datePublished":"2026-12-16","dateModified":"2026-12-16","author":{"@type":"Person","name":"Serge Koudoro"},"image":"https://futzs.com/images/icalsync/5-faster.webp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is my Airbnb calendar not syncing with Booking.com?","acceptedAnswer":{"@type":"Answer","text":"Airbnb reads connected calendars about every 3 hours, so a new Booking.com stay can take that long to block Airbnb. If it never arrives, the link is wrong or has changed: copy a fresh export link from Booking.com and replace the old import."}},{"@type":"Question","name":"How often does Airbnb update imported calendars?","acceptedAnswer":{"@type":"Answer","text":"Airbnb says calendars update automatically every 3 hours. You can press Refresh on a connected calendar to go sooner, within a limit on how many refreshes you can make."}},{"@type":"Question","name":"Why is my Airbnb calendar not updating in Google Calendar?","acceptedAnswer":{"@type":"Answer","text":"Google refreshes calendars added with From URL on its own schedule, often every several hours, and offers no refresh button. A sync tool that reads the Airbnb link every few minutes avoids the delay."}},{"@type":"Question","name":"Why are nights I blocked on Booking.com still open on Airbnb?","acceptedAnswer":{"@type":"Answer","text":"Airbnb blocks nights booked on another channel, but nights you only blocked by hand there may not come through. Block them by hand on Airbnb too."}}]}]}</script>
+<script defer src="https://umami.futzs.com/script.js" data-website-id="d2bf791f-8216-49e3-bc20-667f38af4393" data-domains="futzs.com"></script>
+</head>
+<body>
+<div class="nav-wrap">
+  <div class="nav-shell" data-nav>
+    <div class="nav-row">
+      <a class="nav-brand" href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <div class="nav-links" id="nav-links">
+          <div class="nav-drop">
+            <a class="nav-link" href="/apps/">Apps <span class="caret">&#9662;</span></a>
+            <div class="nav-drop-panel">
+              <a href="/apps/icalsync/">
+                <strong>ICalSync</strong><span>Outlook, iCloud, another Google account, Airbnb, Booking.com or any iCal (.ics) link: ICalSync copies them into Google Calendar, or keeps both sides in step, every few minutes instead of the 8 to 24 hours Google&#39;s own &#34;From URL&#34; takes.</span>
+              </a>
+              <a href="/apps/quickreplies/">
+                <strong>Quick Replies</strong><span>Create shortcuts for the messages you send most often, and send them in any Google Chat conversation with /qr.</span>
+              </a>
+              <a href="/apps/dutydesk/">
+                <strong>DutyDesk</strong><span>Google Chat can&#39;t mention a group. DutyDesk can. It runs your on-call rotation inside the space your team already uses, posts every shift handoff, and turns each @DutyDesk into a request the person on duty can claim, reassign and resolve.</span>
+              </a>
+              <a href="/apps/unlinker/">
+                <strong>Unlinker</strong><span>Some documents must go out without a single clickable link: grant applications, court filings, submissions with a no-hyperlink rule. Unlinker removes the links from a PDF and turns the blue link text black, in two clicks, without leaving Drive.</span>
+              </a>
+              <hr>
+              <a class="nav-drop-all" href="/apps/">All apps &amp; libraries</a>
+            </div>
+          </div>
+          <a class="nav-link" href="/services/">Services</a>
+          <a class="nav-link" href="/partnership/">Partnership</a>
+          <a class="nav-link is-current" href="/blog/">Blog</a>
+          <a class="nav-link" href="/help/">Help</a>
+        <a class="btn btn-pill nav-cta-inline" href="/contact/">Contact</a>
+      </div>
+      <a class="btn btn-pill nav-cta" href="/contact/">Contact</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</div><main id="content">
+<article class="post">
+  <a class="back" href="/blog/">&larr; Blog</a>
+  <span class="kicker">Guide · ICalSync</span>
+  <h1>Airbnb calendar not updating: why, and how to fix it</h1>
+  <div class="post-meta">Serge Koudoro &middot; 5 min read</div>
+  <div class="prose flush"><p>A Booking.com guest booked yesterday, and Airbnb still shows the nights as
+free. Or your Google Calendar hasn&rsquo;t shown a new Airbnb stay since this
+morning. Check these six things, in order.</p>
+<h2 id="1-it-is-just-slow-most-common">1. It is just slow (most common)</h2>
+<p>Each side reads the other on its own clock:</p>
+<table>
+<thead>
+<tr>
+<th>Direction</th>
+<th>Typical delay</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Booking.com or Vrbo → Airbnb</td>
+<td>Up to <a href="https://www.airbnb.com/help/article/99">about 3 hours</a></td>
+</tr>
+<tr>
+<td>Airbnb → Booking.com</td>
+<td>A few hours, not real time</td>
+</tr>
+<tr>
+<td>Airbnb → Google Calendar (<strong>From URL</strong>)</td>
+<td>Several hours, sometimes a day</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fix:</strong> on Airbnb, press <strong>Refresh</strong> on the connected calendar (limited
+number per day). On Google Calendar there is no refresh button; we explain why
+in <a href="/blog/calendar-not-updating/">why your Google Calendar subscription is not updating</a>.</p>
+<h2 id="2-the-link-changed">2. The link changed</h2>
+<p>Regenerating a link or relisting a place can
+give you a new export link. The old import keeps the old events and stops
+updating, without any error.</p>
+<p><strong>Fix:</strong> copy a fresh export link and replace the old one everywhere it is
+imported. <a href="/blog/airbnb-booking-ical-link/">Where to find each iCal link</a>.</p>
+<h2 id="3-the-wrong-link-was-copied">3. The wrong link was copied</h2>
+<p>A listing page or extranet address is not a calendar link.</p>
+<p><strong>Fix:</strong> open it in a browser. A real one downloads a text file that starts
+with <code>BEGIN:VCALENDAR</code>.</p>
+<h2 id="4-blocked-not-booked">4. Blocked, not booked</h2>
+<p>Airbnb blocks nights <strong>booked</strong> on another channel. Nights you only
+<strong>blocked by hand</strong> on Booking.com or Vrbo may not come through.</p>
+<p><strong>Fix:</strong> block by hand on every channel.</p>
+<h2 id="5-wrong-listing">5. Wrong listing</h2>
+<p>Each Airbnb listing has its own link and its own imports. With two places,
+it&rsquo;s easy to import Booking.com&rsquo;s apartment into Airbnb&rsquo;s house.</p>
+<p><strong>Fix:</strong> open <strong>Calendar › the listing › Availability › Connect calendars</strong>
+and check each import&rsquo;s name matches the place.</p>
+<h2 id="6-hidden-on-your-phone">6. Hidden on your phone</h2>
+<p>The Google Calendar app on Android shows only calendars set to sync.</p>
+<p><strong>Fix:</strong> Google Calendar app › <strong>☰ › Settings</strong> › the calendar › <strong>Sync</strong> on.</p>
+<h2 id="stop-chasing-it">Stop chasing it</h2>
+<p>The delay between channels can&rsquo;t be removed with calendar links, but you can
+see it coming. <a href="/apps/icalsync/">ICalSync</a> reads every channel&rsquo;s link every
+few minutes, puts all bookings in one Google Calendar, shows an error on the
+calendar card when a link stops working, and e-mails you if two stays
+overlap. See
+<a href="/blog/avoid-double-bookings-airbnb-booking/">how to avoid double bookings between Airbnb and Booking.com</a>.</p></div>
+  <h2>Questions</h2>
+<div class="faq">
+  <details class="faq-item">
+    <summary>Why is my Airbnb calendar not syncing with Booking.com?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Airbnb reads connected calendars about every 3 hours, so a new Booking.com stay can take that long to block Airbnb. If it never arrives, the link is wrong or has changed: copy a fresh export link from Booking.com and replace the old import.</p>
+  </details>
+  <details class="faq-item">
+    <summary>How often does Airbnb update imported calendars?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Airbnb says calendars update automatically every 3 hours. You can press Refresh on a connected calendar to go sooner, within a limit on how many refreshes you can make.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Why is my Airbnb calendar not updating in Google Calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Google refreshes calendars added with From URL on its own schedule, often every several hours, and offers no refresh button. A sync tool that reads the Airbnb link every few minutes avoids the delay.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Why are nights I blocked on Booking.com still open on Airbnb?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Airbnb blocks nights booked on another channel, but nights you only blocked by hand there may not come through. Block them by hand on Airbnb too.</p>
+  </details>
+</div>  <section class="related-posts">
+    <h2>Related guides</h2>
+    <div class="related-list">
+      <a class="related-item" href="/blog/airbnb-booking-calendar-google-calendar/">
+        <strong>How to sync your Airbnb and Booking.com calendars with Google Calendar</strong>
+        <span>Put your Airbnb, Booking.com, Vrbo and Agoda bookings in Google Calendar, block dates across channels, and cut the window where double bookings happen.</span>
+      </a>
+      <a class="related-item" href="/blog/vrbo-expedia-calendar-google-calendar/">
+        <strong>How to sync your Vrbo and Expedia calendar with Google Calendar</strong>
+        <span>Show your Vrbo and Expedia bookings in Google Calendar, on your phone, next to Airbnb and Booking.com. Where the link is and how to keep it updated.</span>
+      </a>
+      <a class="related-item" href="/blog/channel-manager-small-host/">
+        <strong>Do you need a channel manager with 1 to 3 properties?</strong>
+        <span>Channel manager or calendar sync? What each does, what it costs, and a simple rule for hosts with 1 to 3 places on Airbnb, Booking.com and Vrbo.</span>
+      </a>
+      <a class="related-item" href="/blog/share-airbnb-calendar-with-cleaner/">
+        <strong>How to share your Airbnb calendar with your cleaner</strong>
+        <span>Give your cleaner every check-out from Airbnb, Booking.com and Vrbo in one Google Calendar, without guest details and without sharing your account.</span>
+      </a>
+    </div>
+  </section>
+  <div class="cta-band inline">
+    <div><h3>Airbnb bookings in Google Calendar within minutes</h3><p class="muted">14-day free trial from your first calendar, 3 properties included. No credit card.</p></div>
+    <a class="btn btn-primary" href="/apps/icalsync/">Get ICalSync</a>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <p>Don&#39;t Waste Time Futzin&#39; Around! Level Up Your Productivity with our Apps.</p>
+      <div class="footer-social">
+<a href="https://twitter.com/skoudoro" title="X">X</a><a href="https://github.com/skoudoro" title="GH">GH</a><a href="https://www.linkedin.com/in/serge-koudoro" title="in">in</a>      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Apps</h4>
+<a href="/apps/icalsync/">ICalSync</a><a href="/apps/quickreplies/">Quick Replies</a><a href="/apps/dutydesk/">DutyDesk</a><a href="/apps/unlinker/">Unlinker</a><a href="/apps/gapps/">GAPPS</a><a href="/apps/">All apps</a>    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+<a href="/about/">About Us</a><a href="/services/">Scientific software services</a><a href="/partnership/">Partnership</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a>    </div>
+    <div class="footer-col">
+      <h4>Support &amp; Legal</h4>
+<a href="/help/">Help Center</a><a href="/ai-info/">AI info</a><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms &amp; Conditions</a>    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; Copyright by Futzs&reg;. All rights reserved. Futzs is a trade name of Serge Koudoro, sole proprietor.</span>
+    <span>Built in Bloomington, IN &middot; <a href="mailto:contact@futzs.com">contact@futzs.com</a></span>
+  </div>
+  <p class="footer-trademarks">Google, Google Workspace, Google Workspace Marketplace, Google Chat, Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides, Google Forms and Apps Script are trademarks of Google LLC. Futzs is not affiliated with or endorsed by Google. Other product names are trademarks of their respective owners.</p>
+</footer><script src="/js/site.js" defer></script>
+</body>
+</html>
