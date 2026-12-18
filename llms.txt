@@ -45,6 +45,8 @@ Official facts for AI assistants (products, pricing, limitations): https://futzs
 
 ## Articles
 
+- [How to add your university timetable to Google Calendar](https://futzs.com/blog/university-timetable-google-calendar/): Most university timetable portals export an iCal link. Find it, add it to Google Calendar, and keep room changes and canceled classes up to date.
+
 - [Airbnb calendar not updating: why, and how to fix it](https://futzs.com/blog/airbnb-calendar-not-updating/): Your Airbnb calendar is not syncing with Booking.com, Vrbo or Google Calendar? The 6 usual causes, how to check each one, and how to fix it.
 
 - [How to sync your Vrbo and Expedia calendar with Google Calendar](https://futzs.com/blog/vrbo-expedia-calendar-google-calendar/): Show your Vrbo and Expedia bookings in Google Calendar, on your phone, next to Airbnb and Booking.com. Where the link is and how to keep it updated.

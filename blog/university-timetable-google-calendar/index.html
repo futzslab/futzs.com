@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>University timetable to Google Calendar (iCal link, kept updated)</title>
+<meta name="description" content="Most university timetable portals export an iCal link. Find it, add it to Google Calendar, and keep room changes and canceled classes up to date.">
+<link rel="canonical" href="https://futzs.com/blog/university-timetable-google-calendar/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Serge Koudoro">
+<meta name="theme-color" content="#b68235">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Futzs">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="University timetable to Google Calendar (iCal link, kept updated)">
+<meta property="og:description" content="Most university timetable portals export an iCal link. Find it, add it to Google Calendar, and keep room changes and canceled classes up to date.">
+<meta property="og:url" content="https://futzs.com/blog/university-timetable-google-calendar/">
+<meta property="og:image" content="https://futzs.com/images/icalsync/1-hero.webp">
+<meta property="og:image:alt" content="How to add your university timetable to Google Calendar">
+<meta property="article:published_time" content="2026-12-18"><meta property="article:author" content="Serge Koudoro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="University timetable to Google Calendar (iCal link, kept updated)">
+<meta name="twitter:description" content="Most university timetable portals export an iCal link. Find it, add it to Google Calendar, and keep room changes and canceled classes up to date.">
+<meta name="twitter:image" content="https://futzs.com/images/icalsync/1-hero.webp">
+
+<link rel="icon" href="/images/futzs_favicon.png">
+<link rel="apple-touch-icon" href="/images/futzs_favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Futzs — Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/main.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://futzs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://futzs.com/blog/"},{"@type":"ListItem","position":3,"name":"How to add your university timetable to Google Calendar","item":"https://futzs.com/blog/university-timetable-google-calendar/"}]},{"@type":"BlogPosting","headline":"How to add your university timetable to Google Calendar","description":"Most university timetable portals export an iCal link. Find it, add it to Google Calendar, and keep room changes and canceled classes up to date.","url":"https://futzs.com/blog/university-timetable-google-calendar/","mainEntityOfPage":{"@type":"WebPage","@id":"https://futzs.com/blog/university-timetable-google-calendar/"},"publisher":{"@id":"https://futzs.com/#organization"},"inLanguage":"en","datePublished":"2026-12-18","dateModified":"2026-12-18","author":{"@type":"Person","name":"Serge Koudoro"},"image":"https://futzs.com/images/icalsync/1-hero.webp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I add my university timetable to Google Calendar?","acceptedAnswer":{"@type":"Answer","text":"In your timetable portal, look for Subscribe, Export, iCal, ICS or Add to calendar and copy the link. In Google Calendar on a computer, choose Other calendars, +, From URL, and paste it."}},{"@type":"Question","name":"Why doesn't my timetable show room changes in Google Calendar?","acceptedAnswer":{"@type":"Answer","text":"Google refreshes calendars added from a URL on its own schedule, often every several hours. Room changes and canceled classes arrive late. A sync tool that reads the link every few minutes fixes that."}},{"@type":"Question","name":"Should I download the .ics file or copy the link?","acceptedAnswer":{"@type":"Answer","text":"Copy the link. A downloaded file is a one-time copy: changes made after you import it never reach Google Calendar."}}]}]}</script>
+<script defer src="https://umami.futzs.com/script.js" data-website-id="d2bf791f-8216-49e3-bc20-667f38af4393" data-domains="futzs.com"></script>
+</head>
+<body>
+<div class="nav-wrap">
+  <div class="nav-shell" data-nav>
+    <div class="nav-row">
+      <a class="nav-brand" href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <div class="nav-links" id="nav-links">
+          <div class="nav-drop">
+            <a class="nav-link" href="/apps/">Apps <span class="caret">&#9662;</span></a>
+            <div class="nav-drop-panel">
+              <a href="/apps/icalsync/">
+                <strong>ICalSync</strong><span>Outlook, iCloud, another Google account, Airbnb, Booking.com or any iCal (.ics) link: ICalSync copies them into Google Calendar, or keeps both sides in step, every few minutes instead of the 8 to 24 hours Google&#39;s own &#34;From URL&#34; takes.</span>
+              </a>
+              <a href="/apps/quickreplies/">
+                <strong>Quick Replies</strong><span>Create shortcuts for the messages you send most often, and send them in any Google Chat conversation with /qr.</span>
+              </a>
+              <a href="/apps/dutydesk/">
+                <strong>DutyDesk</strong><span>Google Chat can&#39;t mention a group. DutyDesk can. It runs your on-call rotation inside the space your team already uses, posts every shift handoff, and turns each @DutyDesk into a request the person on duty can claim, reassign and resolve.</span>
+              </a>
+              <a href="/apps/unlinker/">
+                <strong>Unlinker</strong><span>Some documents must go out without a single clickable link: grant applications, court filings, submissions with a no-hyperlink rule. Unlinker removes the links from a PDF and turns the blue link text black, in two clicks, without leaving Drive.</span>
+              </a>
+              <hr>
+              <a class="nav-drop-all" href="/apps/">All apps &amp; libraries</a>
+            </div>
+          </div>
+          <a class="nav-link" href="/services/">Services</a>
+          <a class="nav-link" href="/partnership/">Partnership</a>
+          <a class="nav-link is-current" href="/blog/">Blog</a>
+          <a class="nav-link" href="/help/">Help</a>
+        <a class="btn btn-pill nav-cta-inline" href="/contact/">Contact</a>
+      </div>
+      <a class="btn btn-pill nav-cta" href="/contact/">Contact</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</div><main id="content">
+<article class="post">
+  <a class="back" href="/blog/">&larr; Blog</a>
+  <span class="kicker">Guide · ICalSync</span>
+  <h1>How to add your university timetable to Google Calendar</h1>
+  <div class="post-meta">Serge Koudoro &middot; 3 min read</div>
+  <div class="prose flush"><p>Your timetable lives in the university portal. You live in Google Calendar.
+Most timetable systems can share your schedule as a calendar link (iCal), so
+you can have both.</p>
+<h2 id="step-1-find-the-link">Step 1: find the link</h2>
+<p>Open your personal timetable in the university portal and look for:</p>
+<ul>
+<li><strong>Subscribe</strong>, <strong>Add to calendar</strong> or <strong>Sync to calendar</strong></li>
+<li><strong>Export</strong>, <strong>iCal</strong>, <strong>ICS</strong> or <strong>webcal</strong></li>
+</ul>
+<p>Copy the <strong>link</strong>, not a downloaded file. A file is a one-time copy: room
+changes after you import it never reach Google.</p>
+<p>No button? Search your university&rsquo;s help pages for <em>timetable calendar
+subscription</em>, or ask student services. Some only offer it for your
+personal timetable, not for course pages.</p>
+<h2 id="step-2-add-it-to-google-calendar">Step 2: add it to Google Calendar</h2>
+<p><strong>Free way.</strong> On a computer: <strong>Other calendars › + › From URL</strong>, paste,
+<strong>Add calendar</strong>. A <code>webcal://</code> link works too.</p>
+<p><strong>Kept up to date.</strong> Google refreshes URL calendars every several hours, so
+a room change at 8:00 may show after your class. Install
+<a href="https://workspace.google.com/marketplace/app/icalsync/1001284326178">ICalSync</a>,
+choose <strong>Calendar link (ICS)</strong>, paste the link and pick a Google calendar.
+It reads the link every few minutes and copies new, moved and canceled
+classes.</p>
+<h2 id="step-3-make-it-useful">Step 3: make it useful</h2>
+<ul>
+<li><strong>Color</strong> the timetable so classes stand out.</li>
+<li><strong>Reminders:</strong> set a default notification on the calendar, for example 15
+  minutes before each class.</li>
+<li><strong>Phone:</strong> on Android, Google Calendar app › <strong>☰ › Settings</strong> › the
+  calendar › <strong>Sync</strong> on.</li>
+</ul>
+<h2 id="assignments-too">Assignments too</h2>
+<p>Due dates often live in your learning platform, not the timetable. Same
+method:
+<a href="/blog/canvas-calendar-google-calendar/">Canvas</a>,
+<a href="/blog/moodle-calendar-google-calendar/">Moodle</a>,
+<a href="/blog/blackboard-calendar-google-calendar/">Blackboard</a>,
+<a href="/blog/brightspace-calendar-google-calendar/">Brightspace</a>,
+<a href="/blog/schoology-calendar-google-calendar/">Schoology</a>, or a
+<a href="/blog/school-outlook-calendar-google-calendar/">school Outlook calendar</a>.</p></div>
+  <h2>Questions</h2>
+<div class="faq">
+  <details class="faq-item">
+    <summary>How do I add my university timetable to Google Calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>In your timetable portal, look for Subscribe, Export, iCal, ICS or Add to calendar and copy the link. In Google Calendar on a computer, choose Other calendars, +, From URL, and paste it.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Why doesn&#39;t my timetable show room changes in Google Calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Google refreshes calendars added from a URL on its own schedule, often every several hours. Room changes and canceled classes arrive late. A sync tool that reads the link every few minutes fixes that.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Should I download the .ics file or copy the link?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Copy the link. A downloaded file is a one-time copy: changes made after you import it never reach Google Calendar.</p>
+  </details>
+</div>  <section class="related-posts">
+    <h2>Related guides</h2>
+    <div class="related-list">
+      <a class="related-item" href="/blog/canvas-calendar-google-calendar/">
+        <strong>How to add your Canvas calendar to Google Calendar (and keep it up to date)</strong>
+        <span>Find the Canvas Calendar Feed link, add it to Google Calendar in 2 minutes, and fix slow updates, missing assignments and wrong times.</span>
+      </a>
+      <a class="related-item" href="/blog/school-outlook-calendar-google-calendar/">
+        <strong>How to get your school Outlook calendar into your personal Google Calendar</strong>
+        <span>Your university uses Outlook, you live in Google Calendar. Three ways to bring your school calendar over, including one that needs no IT approval.</span>
+      </a>
+      <a class="related-item" href="/blog/schoology-calendar-google-calendar/">
+        <strong>How to add your Schoology calendar to Google Calendar (for students and parents)</strong>
+        <span>Turn on Schoology&#39;s iCal link, add it to Google Calendar, and fix the usual problems: missing option, empty calendar errors, slow updates and wrong times.</span>
+      </a>
+      <a class="related-item" href="/blog/brightspace-calendar-google-calendar/">
+        <strong>How to add your Brightspace (D2L) calendar to Google Calendar</strong>
+        <span>Turn on calendar feeds in Brightspace, copy the Subscribe link, add it to Google Calendar, and fix a missing Subscribe button, slow updates and wrong times.</span>
+      </a>
+    </div>
+  </section>
+  <div class="cta-band inline">
+    <div><h3>Your timetable in Google Calendar, kept up to date</h3><p class="muted">14-day free trial from your first calendar. No credit card.</p></div>
+    <a class="btn btn-primary" href="/apps/icalsync/">Get ICalSync</a>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <p>Don&#39;t Waste Time Futzin&#39; Around! Level Up Your Productivity with our Apps.</p>
+      <div class="footer-social">
+<a href="https://twitter.com/skoudoro" title="X">X</a><a href="https://github.com/skoudoro" title="GH">GH</a><a href="https://www.linkedin.com/in/serge-koudoro" title="in">in</a>      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Apps</h4>
+<a href="/apps/icalsync/">ICalSync</a><a href="/apps/quickreplies/">Quick Replies</a><a href="/apps/dutydesk/">DutyDesk</a><a href="/apps/unlinker/">Unlinker</a><a href="/apps/gapps/">GAPPS</a><a href="/apps/">All apps</a>    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+<a href="/about/">About Us</a><a href="/services/">Scientific software services</a><a href="/partnership/">Partnership</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a>    </div>
+    <div class="footer-col">
+      <h4>Support &amp; Legal</h4>
+<a href="/help/">Help Center</a><a href="/ai-info/">AI info</a><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms &amp; Conditions</a>    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; Copyright by Futzs&reg;. All rights reserved. Futzs is a trade name of Serge Koudoro, sole proprietor.</span>
+    <span>Built in Bloomington, IN &middot; <a href="mailto:contact@futzs.com">contact@futzs.com</a></span>
+  </div>
+  <p class="footer-trademarks">Google, Google Workspace, Google Workspace Marketplace, Google Chat, Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides, Google Forms and Apps Script are trademarks of Google LLC. Futzs is not affiliated with or endorsed by Google. Other product names are trademarks of their respective owners.</p>
+</footer><script src="/js/site.js" defer></script>
+</body>
+</html>
