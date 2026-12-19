@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opsgenie schedule to Google Chat: move your on-call rotation in 15 minutes</title>
+<meta name="description" content="A step-by-step move from an Opsgenie schedule to an on-call rotation in Google Chat: who maps to what, overrides, time off, and requests nobody picks up.">
+<link rel="canonical" href="https://futzs.com/blog/move-opsgenie-schedule-to-google-chat/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Serge Koudoro">
+<meta name="theme-color" content="#b68235">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Futzs">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Opsgenie schedule to Google Chat: move your on-call rotation in 15 minutes">
+<meta property="og:description" content="A step-by-step move from an Opsgenie schedule to an on-call rotation in Google Chat: who maps to what, overrides, time off, and requests nobody picks up.">
+<meta property="og:url" content="https://futzs.com/blog/move-opsgenie-schedule-to-google-chat/">
+<meta property="og:image" content="https://futzs.com/images/dutydesk/5-setup.webp">
+<meta property="og:image:alt" content="Move your Opsgenie on-call schedule to Google Chat">
+<meta property="article:published_time" content="2026-12-19"><meta property="article:author" content="Serge Koudoro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Opsgenie schedule to Google Chat: move your on-call rotation in 15 minutes">
+<meta name="twitter:description" content="A step-by-step move from an Opsgenie schedule to an on-call rotation in Google Chat: who maps to what, overrides, time off, and requests nobody picks up.">
+<meta name="twitter:image" content="https://futzs.com/images/dutydesk/5-setup.webp">
+
+<link rel="icon" href="/images/futzs_favicon.png">
+<link rel="apple-touch-icon" href="/images/futzs_favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Futzs — Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/main.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://futzs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://futzs.com/blog/"},{"@type":"ListItem","position":3,"name":"Move your Opsgenie on-call schedule to Google Chat","item":"https://futzs.com/blog/move-opsgenie-schedule-to-google-chat/"}]},{"@type":"BlogPosting","headline":"Move your Opsgenie on-call schedule to Google Chat","description":"A step-by-step move from an Opsgenie schedule to an on-call rotation in Google Chat: who maps to what, overrides, time off, and requests nobody picks up.","url":"https://futzs.com/blog/move-opsgenie-schedule-to-google-chat/","mainEntityOfPage":{"@type":"WebPage","@id":"https://futzs.com/blog/move-opsgenie-schedule-to-google-chat/"},"publisher":{"@id":"https://futzs.com/#organization"},"inLanguage":"en","datePublished":"2026-12-19","dateModified":"2026-12-19","author":{"@type":"Person","name":"Serge Koudoro"},"image":"https://futzs.com/images/dutydesk/5-setup.webp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I import my Opsgenie schedule automatically?","acceptedAnswer":{"@type":"Answer","text":"No. You set the rotation again in /dd_setup: the people in order, the cadence and the handoff time. For a team of five it is quicker than an import would be."}},{"@type":"Question","name":"What replaces Opsgenie overrides?","acceptedAnswer":{"@type":"Answer","text":"In Google Chat, run /dd_duty and click Cover a shift. Pick who covers, from when and until when. Requests in that window go to them, and the rotation itself does not move."}},{"@type":"Question","name":"What replaces escalation policies?","acceptedAnswer":{"@type":"Answer","text":"In /dd_setup, Requests nobody claims. After the delay you pick (15 minutes, 30 minutes or 1 hour), DutyDesk mentions the person on duty again in the thread; after twice that delay it hands the request to the next person in the rotation, once."}},{"@type":"Question","name":"My Opsgenie schedule has several layers. Does that work?","acceptedAnswer":{"@type":"Answer","text":"DutyDesk runs one rotation per Chat space. Two layers, for example first and second line, become two spaces, each with its own rotation."}}]}]}</script>
+<script defer src="https://umami.futzs.com/script.js" data-website-id="d2bf791f-8216-49e3-bc20-667f38af4393" data-domains="futzs.com"></script>
+</head>
+<body>
+<div class="nav-wrap">
+  <div class="nav-shell" data-nav>
+    <div class="nav-row">
+      <a class="nav-brand" href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <div class="nav-links" id="nav-links">
+          <div class="nav-drop">
+            <a class="nav-link" href="/apps/">Apps <span class="caret">&#9662;</span></a>
+            <div class="nav-drop-panel">
+              <a href="/apps/icalsync/">
+                <strong>ICalSync</strong><span>Outlook, iCloud, another Google account, Airbnb, Booking.com or any iCal (.ics) link: ICalSync copies them into Google Calendar, or keeps both sides in step, every few minutes instead of the 8 to 24 hours Google&#39;s own &#34;From URL&#34; takes.</span>
+              </a>
+              <a href="/apps/quickreplies/">
+                <strong>Quick Replies</strong><span>Create shortcuts for the messages you send most often, and send them in any Google Chat conversation with /qr.</span>
+              </a>
+              <a href="/apps/dutydesk/">
+                <strong>DutyDesk</strong><span>Google Chat can&#39;t mention a group. DutyDesk can. It runs your on-call rotation inside the space your team already uses, posts every shift handoff, and turns each @DutyDesk into a request the person on duty can claim, reassign and resolve.</span>
+              </a>
+              <a href="/apps/unlinker/">
+                <strong>Unlinker</strong><span>Some documents must go out without a single clickable link: grant applications, court filings, submissions with a no-hyperlink rule. Unlinker removes the links from a PDF and turns the blue link text black, in two clicks, without leaving Drive.</span>
+              </a>
+              <hr>
+              <a class="nav-drop-all" href="/apps/">All apps &amp; libraries</a>
+            </div>
+          </div>
+          <a class="nav-link" href="/services/">Services</a>
+          <a class="nav-link" href="/partnership/">Partnership</a>
+          <a class="nav-link is-current" href="/blog/">Blog</a>
+          <a class="nav-link" href="/help/">Help</a>
+        <a class="btn btn-pill nav-cta-inline" href="/contact/">Contact</a>
+      </div>
+      <a class="btn btn-pill nav-cta" href="/contact/">Contact</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</div><main id="content">
+<article class="post">
+  <a class="back" href="/blog/">&larr; Blog</a>
+  <span class="kicker">Guide · DutyDesk</span>
+  <h1>Move your Opsgenie on-call schedule to Google Chat</h1>
+  <div class="post-meta">Serge Koudoro &middot; 5 min read</div>
+  <div class="prose flush"><p>Opsgenie is switched off on <strong>April 5, 2027</strong>
+(<a href="https://www.atlassian.com/software/opsgenie">Atlassian</a>). If your team used
+it to know who is on call, and people in Google Chat asked that person for
+help, you can move the whole thing into Chat in about fifteen minutes.</p>
+<p>Not sure that is your case? Start with
+<a href="/blog/opsgenie-alternative-google-workspace/">which half of Opsgenie you used</a>.</p>
+<h2 id="step-1-write-down-your-current-schedule">Step 1: Write down your current schedule</h2>
+<p>Open your schedule in Opsgenie and note four things:</p>
+<ol>
+<li><strong>Who</strong> is in the rotation, <strong>in order</strong>.</li>
+<li><strong>How often</strong> it changes hands: every day, every week, every two weeks.</li>
+<li><strong>When</strong>: the day and the time of the handoff, and the timezone.</li>
+<li><strong>Upcoming overrides and days off</strong> for the next month or two.</li>
+</ol>
+<p>That is all DutyDesk needs. You don&rsquo;t have to export anything.</p>
+<h2 id="step-2-add-dutydesk-to-your-teams-space">Step 2: Add DutyDesk to your team&rsquo;s space</h2>
+<p>Pick the Google Chat space where people already ask for help: IT, support,
+office, ops. Install <a href="/apps/dutydesk/">DutyDesk</a> from the Google Workspace
+Marketplace, then add it to that space (space name › <strong>Apps &amp; integrations</strong> ›
+<strong>Add apps</strong>). DutyDesk posts a short checklist.</p>
+<h2 id="step-3-run-dd_setup">Step 3: Run /dd_setup</h2>
+<p>Type <code>/dd_setup</code> in the space. One dialog holds the whole rotation:</p>
+<ul>
+<li><strong>Who</strong>: the people on duty, in the order they take it.</li>
+<li><strong>When it changes hands</strong>: daily, weekly or every two weeks, then the day and
+  the time, in the team&rsquo;s timezone.</li>
+<li><strong>Requests nobody claims</strong>: 15 minutes, 30 minutes, 1 hour, or never.</li>
+<li><strong>Language</strong> of the space.</li>
+</ul>
+<p>Save it. DutyDesk posts who is on duty now and who is next.</p>
+<h2 id="what-maps-to-what">What maps to what</h2>
+<table>
+<thead>
+<tr>
+<th>In Opsgenie</th>
+<th>In Google Chat with DutyDesk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Schedule</td>
+<td>The rotation of one Chat space</td>
+</tr>
+<tr>
+<td>Rotation participants</td>
+<td><strong>Who</strong>, in order, in <code>/dd_setup</code></td>
+</tr>
+<tr>
+<td>Daily or weekly rotation</td>
+<td>Daily, weekly or every two weeks</td>
+</tr>
+<tr>
+<td>Override</td>
+<td><code>/dd_duty</code> › <strong>Cover a shift…</strong></td>
+</tr>
+<tr>
+<td>Time off</td>
+<td><code>/dd_duty</code> › <strong>I&rsquo;m away…</strong>, skipped at every handoff</td>
+</tr>
+<tr>
+<td>Escalation policy</td>
+<td><strong>Requests nobody claims</strong>: mentioned again, then handed to the next person once</td>
+</tr>
+<tr>
+<td>&ldquo;Who is on call?&rdquo; in the Opsgenie app</td>
+<td><code>/dd_duty</code>, the side panel in Gmail and Calendar, or the Google Calendar feed</td>
+</tr>
+<tr>
+<td>Several layers</td>
+<td>One space per layer</td>
+</tr>
+<tr>
+<td>Monitoring integrations, phone calls</td>
+<td>No equivalent: keep an incident tool for those</td>
+</tr>
+</tbody>
+</table>
+<h2 id="step-4-move-the-overrides-and-days-off">Step 4: Move the overrides and days off</h2>
+<p>For each override you noted, run <code>/dd_duty</code> › <strong>Cover a shift…</strong> and pick who
+covers, from when, until when. For each holiday, the person themselves (or you
+for them) uses <strong>I&rsquo;m away…</strong> with the first and last day. DutyDesk passes them
+over and puts them back in the order when they return.</p>
+<h2 id="step-5-tell-the-team-to-mention-dutydesk">Step 5: Tell the team to mention @DutyDesk</h2>
+<p>From now on, a request is a message in the space that starts with
+<strong>@DutyDesk</strong>. It turns into a card in its own thread, and the person on duty
+can claim it, reassign it or resolve it. Nobody has to look up the schedule
+first.</p>
+<p>Two habits help in the first week:</p>
+<ul>
+<li>Pin a message in the space: &ldquo;Need help? Write @DutyDesk and your request.&rdquo;</li>
+<li>Ask everyone on the rotation to add the Google Calendar feed: <code>/dd_duty</code> ›
+  <strong>Add to calendar</strong>. Their shifts show up next to their meetings.</li>
+</ul>
+<h2 id="step-6-run-both-for-one-handoff-then-switch-opsgenie-off">Step 6: Run both for one handoff, then switch Opsgenie off</h2>
+<p>Keep Opsgenie for one more handoff and check that DutyDesk posts the heads-up
+the day before and the handoff on time. Then remove the schedule from Opsgenie,
+well before April 5.</p></div>
+  <h2>Questions</h2>
+<div class="faq">
+  <details class="faq-item">
+    <summary>Can I import my Opsgenie schedule automatically?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>No. You set the rotation again in /dd_setup: the people in order, the cadence and the handoff time. For a team of five it is quicker than an import would be.</p>
+  </details>
+  <details class="faq-item">
+    <summary>What replaces Opsgenie overrides?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>In Google Chat, run /dd_duty and click Cover a shift. Pick who covers, from when and until when. Requests in that window go to them, and the rotation itself does not move.</p>
+  </details>
+  <details class="faq-item">
+    <summary>What replaces escalation policies?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>In /dd_setup, Requests nobody claims. After the delay you pick (15 minutes, 30 minutes or 1 hour), DutyDesk mentions the person on duty again in the thread; after twice that delay it hands the request to the next person in the rotation, once.</p>
+  </details>
+  <details class="faq-item">
+    <summary>My Opsgenie schedule has several layers. Does that work?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>DutyDesk runs one rotation per Chat space. Two layers, for example first and second line, become two spaces, each with its own rotation.</p>
+  </details>
+</div>  <section class="related-posts">
+    <h2>Related guides</h2>
+    <div class="related-list">
+      <a class="related-item" href="/blog/opsgenie-alternative-google-workspace/">
+        <strong>Opsgenie is shutting down: what Google Workspace teams can use instead</strong>
+        <span>Opsgenie stops on April 5, 2027. If your team used it to run an on-call rotation and route requests, and your team lives in Google Chat, here are your options.</span>
+      </a>
+    </div>
+  </section>
+  <div class="cta-band inline">
+    <div><h3>Set it up before your next handoff</h3><p class="muted">21 days free from the Google Workspace Marketplace. No card needed to start.</p></div>
+    <a class="btn btn-primary" href="/apps/dutydesk/">Get DutyDesk</a>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <p>Don&#39;t Waste Time Futzin&#39; Around! Level Up Your Productivity with our Apps.</p>
+      <div class="footer-social">
+<a href="https://twitter.com/skoudoro" title="X">X</a><a href="https://github.com/skoudoro" title="GH">GH</a><a href="https://www.linkedin.com/in/serge-koudoro" title="in">in</a>      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Apps</h4>
+<a href="/apps/icalsync/">ICalSync</a><a href="/apps/quickreplies/">Quick Replies</a><a href="/apps/dutydesk/">DutyDesk</a><a href="/apps/unlinker/">Unlinker</a><a href="/apps/gapps/">GAPPS</a><a href="/apps/">All apps</a>    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+<a href="/about/">About Us</a><a href="/services/">Scientific software services</a><a href="/partnership/">Partnership</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a>    </div>
+    <div class="footer-col">
+      <h4>Support &amp; Legal</h4>
+<a href="/help/">Help Center</a><a href="/ai-info/">AI info</a><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms &amp; Conditions</a>    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; Copyright by Futzs&reg;. All rights reserved. Futzs is a trade name of Serge Koudoro, sole proprietor.</span>
+    <span>Built in Bloomington, IN &middot; <a href="mailto:contact@futzs.com">contact@futzs.com</a></span>
+  </div>
+  <p class="footer-trademarks">Google, Google Workspace, Google Workspace Marketplace, Google Chat, Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides, Google Forms and Apps Script are trademarks of Google LLC. Futzs is not affiliated with or endorsed by Google. Other product names are trademarks of their respective owners.</p>
+</footer><script src="/js/site.js" defer></script>
+</body>
+</html>
