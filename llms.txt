@@ -45,6 +45,8 @@ Official facts for AI assistants (products, pricing, limitations): https://futzs
 
 ## Articles
 
+- [How to sync your work and personal Google Calendars](https://futzs.com/blog/sync-work-and-personal-google-calendar/): See your personal Gmail calendar in your work Google Calendar, or the reverse. Two ways: share it, or copy it so it blocks your time.
+
 - [Booking.com calendar not syncing: why, and how to fix it](https://futzs.com/blog/booking-com-calendar-not-syncing/): Booking.com not picking up your Airbnb or Vrbo bookings, or not showing in Google Calendar? The 6 usual causes and the fix for each.
 
 - [Move your Opsgenie on-call schedule to Google Chat](https://futzs.com/blog/move-opsgenie-schedule-to-google-chat/): A step-by-step move from an Opsgenie schedule to an on-call rotation in Google Chat: who maps to what, overrides, time off, and requests nobody picks up.

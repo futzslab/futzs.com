@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sync work and personal Google Calendar (2 ways, 2 minutes)</title>
+<meta name="description" content="See your personal Gmail calendar in your work Google Calendar, or the reverse. Two ways: share it, or copy it so it blocks your time.">
+<link rel="canonical" href="https://futzs.com/blog/sync-work-and-personal-google-calendar/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Serge Koudoro">
+<meta name="theme-color" content="#b68235">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Futzs">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Sync work and personal Google Calendar (2 ways, 2 minutes)">
+<meta property="og:description" content="See your personal Gmail calendar in your work Google Calendar, or the reverse. Two ways: share it, or copy it so it blocks your time.">
+<meta property="og:url" content="https://futzs.com/blog/sync-work-and-personal-google-calendar/">
+<meta property="og:image" content="https://futzs.com/images/icalsync/3-all-feeds.webp">
+<meta property="og:image:alt" content="How to sync your work and personal Google Calendars">
+<meta property="article:published_time" content="2026-12-21"><meta property="article:author" content="Serge Koudoro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sync work and personal Google Calendar (2 ways, 2 minutes)">
+<meta name="twitter:description" content="See your personal Gmail calendar in your work Google Calendar, or the reverse. Two ways: share it, or copy it so it blocks your time.">
+<meta name="twitter:image" content="https://futzs.com/images/icalsync/3-all-feeds.webp">
+
+<link rel="icon" href="/images/futzs_favicon.png">
+<link rel="apple-touch-icon" href="/images/futzs_favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Futzs — Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/main.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://futzs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://futzs.com/blog/"},{"@type":"ListItem","position":3,"name":"How to sync your work and personal Google Calendars","item":"https://futzs.com/blog/sync-work-and-personal-google-calendar/"}]},{"@type":"BlogPosting","headline":"How to sync your work and personal Google Calendars","description":"See your personal Gmail calendar in your work Google Calendar, or the reverse. Two ways: share it, or copy it so it blocks your time.","url":"https://futzs.com/blog/sync-work-and-personal-google-calendar/","mainEntityOfPage":{"@type":"WebPage","@id":"https://futzs.com/blog/sync-work-and-personal-google-calendar/"},"publisher":{"@id":"https://futzs.com/#organization"},"inLanguage":"en","datePublished":"2026-12-21","dateModified":"2026-12-21","author":{"@type":"Person","name":"Serge Koudoro"},"image":"https://futzs.com/images/icalsync/3-all-feeds.webp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I see my personal Google Calendar in my work account?","acceptedAnswer":{"@type":"Answer","text":"In your personal Google Calendar, open Settings and sharing for the calendar, and share it with your work e-mail. Then accept it in your work account. Your company may block calendars shared from outside."}},{"@type":"Question","name":"Does a shared personal calendar block time for meetings at work?","acceptedAnswer":{"@type":"Answer","text":"No. Colleagues and scheduling tools only see your work calendar. To block the time, copy the personal events into your work calendar, for example as Busy, with a sync tool."}},{"@type":"Question","name":"Is it safe to copy personal events into a work calendar?","acceptedAnswer":{"@type":"Answer","text":"You can copy them as Busy only, without titles or details, and mark them private. Colleagues see that you are busy, not why."}}]}]}</script>
+<script defer src="https://umami.futzs.com/script.js" data-website-id="d2bf791f-8216-49e3-bc20-667f38af4393" data-domains="futzs.com"></script>
+</head>
+<body>
+<div class="nav-wrap">
+  <div class="nav-shell" data-nav>
+    <div class="nav-row">
+      <a class="nav-brand" href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <div class="nav-links" id="nav-links">
+          <div class="nav-drop">
+            <a class="nav-link" href="/apps/">Apps <span class="caret">&#9662;</span></a>
+            <div class="nav-drop-panel">
+              <a href="/apps/icalsync/">
+                <strong>ICalSync</strong><span>Outlook, iCloud, another Google account, Airbnb, Booking.com or any iCal (.ics) link: ICalSync copies them into Google Calendar, or keeps both sides in step, every few minutes instead of the 8 to 24 hours Google&#39;s own &#34;From URL&#34; takes.</span>
+              </a>
+              <a href="/apps/quickreplies/">
+                <strong>Quick Replies</strong><span>Create shortcuts for the messages you send most often, and send them in any Google Chat conversation with /qr.</span>
+              </a>
+              <a href="/apps/dutydesk/">
+                <strong>DutyDesk</strong><span>Google Chat can&#39;t mention a group. DutyDesk can. It runs your on-call rotation inside the space your team already uses, posts every shift handoff, and turns each @DutyDesk into a request the person on duty can claim, reassign and resolve.</span>
+              </a>
+              <a href="/apps/unlinker/">
+                <strong>Unlinker</strong><span>Some documents must go out without a single clickable link: grant applications, court filings, submissions with a no-hyperlink rule. Unlinker removes the links from a PDF and turns the blue link text black, in two clicks, without leaving Drive.</span>
+              </a>
+              <hr>
+              <a class="nav-drop-all" href="/apps/">All apps &amp; libraries</a>
+            </div>
+          </div>
+          <a class="nav-link" href="/services/">Services</a>
+          <a class="nav-link" href="/partnership/">Partnership</a>
+          <a class="nav-link is-current" href="/blog/">Blog</a>
+          <a class="nav-link" href="/help/">Help</a>
+        <a class="btn btn-pill nav-cta-inline" href="/contact/">Contact</a>
+      </div>
+      <a class="btn btn-pill nav-cta" href="/contact/">Contact</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</div><main id="content">
+<article class="post">
+  <a class="back" href="/blog/">&larr; Blog</a>
+  <span class="kicker">Guide · ICalSync</span>
+  <h1>How to sync your work and personal Google Calendars</h1>
+  <div class="post-meta">Serge Koudoro &middot; 2 min read</div>
+  <div class="prose flush"><p>Personal life in Gmail, meetings in your work account. Colleagues book you
+over your dentist appointment because they can&rsquo;t see it. Two ways to fix it.</p>
+<h2 id="option-1-share-the-calendar-free-view-only">Option 1: share the calendar (free, view only)</h2>
+<ol>
+<li>In your <strong>personal</strong> Google Calendar on a computer, open the calendar&rsquo;s
+   <strong>Settings and sharing</strong>.</li>
+<li>Under <strong>Share with specific people</strong>, add your work e-mail with <strong>See all
+   event details</strong>.</li>
+<li>In your <strong>work</strong> account, open the invitation e-mail and add the calendar.</li>
+</ol>
+<p>You now see both. <strong>But:</strong> colleagues and booking tools still see you as
+free. And some companies block calendars shared from outside.</p>
+<h2 id="option-2-copy-events-as-busy-blocks-your-time">Option 2: copy events as Busy (blocks your time)</h2>
+<ol>
+<li>In your <strong>personal</strong> account: <strong>Settings › the calendar › Integrate
+   calendar</strong>, copy the <strong>Secret address in iCal format</strong>.</li>
+<li>In your <strong>work</strong> account, install
+   <a href="https://workspace.google.com/marketplace/app/icalsync/1001284326178">ICalSync</a>,
+   choose <strong>Calendar link (ICS)</strong> and paste it.</li>
+<li>Pick your main work calendar. In <strong>Advanced options</strong>, hide titles and
+   details, and mark copies as private.</li>
+</ol>
+<p>Personal events now show as <strong>Busy</strong> in your work calendar, within minutes.
+Colleagues see you are busy, not why.</p>
+<p>Keep the secret address private: anyone with it can read your calendar.</p>
+<h2 id="which-one">Which one?</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Share</th>
+<th>Copy as Busy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>You see both</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Blocks your time at work</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Personal details hidden from colleagues</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Free</td>
+<td>14-day trial, then from $4/month</td>
+</tr>
+</tbody>
+</table>
+<p>Work calendar in Outlook instead? See
+<a href="/blog/school-outlook-calendar-google-calendar/">how to get a school or work Outlook calendar into Google Calendar</a>.</p></div>
+  <h2>Questions</h2>
+<div class="faq">
+  <details class="faq-item">
+    <summary>How do I see my personal Google Calendar in my work account?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>In your personal Google Calendar, open Settings and sharing for the calendar, and share it with your work e-mail. Then accept it in your work account. Your company may block calendars shared from outside.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Does a shared personal calendar block time for meetings at work?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>No. Colleagues and scheduling tools only see your work calendar. To block the time, copy the personal events into your work calendar, for example as Busy, with a sync tool.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Is it safe to copy personal events into a work calendar?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>You can copy them as Busy only, without titles or details, and mark them private. Colleagues see that you are busy, not why.</p>
+  </details>
+</div>  <section class="related-posts">
+    <h2>Related guides</h2>
+    <div class="related-list">
+      <a class="related-item" href="/blog/outlook-to-google-calendar/">
+        <strong>How to sync an Outlook calendar with Google Calendar</strong>
+        <span>Put your Outlook or Microsoft 365 calendar in Google Calendar: sign in with Microsoft, publish an ICS link, or forward invites. Which one stays up to date, and why the From URL way lags.</span>
+      </a>
+      <a class="related-item" href="/blog/calendar-not-updating/">
+        <strong>Why your Google Calendar subscription is not updating</strong>
+        <span>Google refreshes calendars added From URL every few hours to once a day, with no refresh button. A 30-second test tells slow from broken, and how to get updates every few minutes.</span>
+      </a>
+      <a class="related-item" href="/blog/share-ical-feed-with-a-team/">
+        <strong>Sharing one iCal feed across a whole team</strong>
+        <span>Sending an .ics URL to twelve colleagues gives you twelve subscriptions, each stale at a different moment. Sync it once into a shared Google Calendar instead.</span>
+      </a>
+      <a class="related-item" href="/blog/ical-feeds/">
+        <strong>What is an iCal connection, and why Google Calendar syncs it so slowly</strong>
+        <span>An iCal connection is a calendar link (.ics) that one app reads from another. What it is, why Google Calendar updates it hours late, and how to sync it every few minutes.</span>
+      </a>
+    </div>
+  </section>
+  <div class="cta-band inline">
+    <div><h3>Personal events block your work calendar, as Busy</h3><p class="muted">14-day free trial from your first calendar. No credit card.</p></div>
+    <a class="btn btn-primary" href="/apps/icalsync/">Get ICalSync</a>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <p>Don&#39;t Waste Time Futzin&#39; Around! Level Up Your Productivity with our Apps.</p>
+      <div class="footer-social">
+<a href="https://twitter.com/skoudoro" title="X">X</a><a href="https://github.com/skoudoro" title="GH">GH</a><a href="https://www.linkedin.com/in/serge-koudoro" title="in">in</a>      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Apps</h4>
+<a href="/apps/icalsync/">ICalSync</a><a href="/apps/quickreplies/">Quick Replies</a><a href="/apps/dutydesk/">DutyDesk</a><a href="/apps/unlinker/">Unlinker</a><a href="/apps/gapps/">GAPPS</a><a href="/apps/">All apps</a>    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+<a href="/about/">About Us</a><a href="/services/">Scientific software services</a><a href="/partnership/">Partnership</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a>    </div>
+    <div class="footer-col">
+      <h4>Support &amp; Legal</h4>
+<a href="/help/">Help Center</a><a href="/ai-info/">AI info</a><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms &amp; Conditions</a>    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; Copyright by Futzs&reg;. All rights reserved. Futzs is a trade name of Serge Koudoro, sole proprietor.</span>
+    <span>Built in Bloomington, IN &middot; <a href="mailto:contact@futzs.com">contact@futzs.com</a></span>
+  </div>
+  <p class="footer-trademarks">Google, Google Workspace, Google Workspace Marketplace, Google Chat, Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides, Google Forms and Apps Script are trademarks of Google LLC. Futzs is not affiliated with or endorsed by Google. Other product names are trademarks of their respective owners.</p>
+</footer><script src="/js/site.js" defer></script>
+</body>
+</html>
