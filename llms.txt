@@ -45,6 +45,8 @@ Official facts for AI assistants (products, pricing, limitations): https://futzs
 
 ## Articles
 
+- [How to block dates on Airbnb and Booking.com at once](https://futzs.com/blog/block-dates-airbnb-booking/): Family staying over the holidays? Block your own dates once, in Google Calendar, and have Airbnb, Booking.com and Vrbo close them too.
+
 - [How to sync your work and personal Google Calendars](https://futzs.com/blog/sync-work-and-personal-google-calendar/): See your personal Gmail calendar in your work Google Calendar, or the reverse. Two ways: share it, or copy it so it blocks your time.
 
 - [Booking.com calendar not syncing: why, and how to fix it](https://futzs.com/blog/booking-com-calendar-not-syncing/): Booking.com not picking up your Airbnb or Vrbo bookings, or not showing in Google Calendar? The 6 usual causes and the fix for each.

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Block dates on Airbnb and Booking.com at the same time</title>
+<meta name="description" content="Family staying over the holidays? Block your own dates once, in Google Calendar, and have Airbnb, Booking.com and Vrbo close them too.">
+<link rel="canonical" href="https://futzs.com/blog/block-dates-airbnb-booking/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Serge Koudoro">
+<meta name="theme-color" content="#b68235">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Futzs">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Block dates on Airbnb and Booking.com at the same time">
+<meta property="og:description" content="Family staying over the holidays? Block your own dates once, in Google Calendar, and have Airbnb, Booking.com and Vrbo close them too.">
+<meta property="og:url" content="https://futzs.com/blog/block-dates-airbnb-booking/">
+<meta property="og:image" content="https://futzs.com/images/icalsync/4-control.webp">
+<meta property="og:image:alt" content="How to block dates on Airbnb and Booking.com at once">
+<meta property="article:published_time" content="2026-12-22"><meta property="article:author" content="Serge Koudoro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Block dates on Airbnb and Booking.com at the same time">
+<meta name="twitter:description" content="Family staying over the holidays? Block your own dates once, in Google Calendar, and have Airbnb, Booking.com and Vrbo close them too.">
+<meta name="twitter:image" content="https://futzs.com/images/icalsync/4-control.webp">
+
+<link rel="icon" href="/images/futzs_favicon.png">
+<link rel="apple-touch-icon" href="/images/futzs_favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Futzs — Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/main.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://futzs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://futzs.com/blog/"},{"@type":"ListItem","position":3,"name":"How to block dates on Airbnb and Booking.com at once","item":"https://futzs.com/blog/block-dates-airbnb-booking/"}]},{"@type":"BlogPosting","headline":"How to block dates on Airbnb and Booking.com at once","description":"Family staying over the holidays? Block your own dates once, in Google Calendar, and have Airbnb, Booking.com and Vrbo close them too.","url":"https://futzs.com/blog/block-dates-airbnb-booking/","mainEntityOfPage":{"@type":"WebPage","@id":"https://futzs.com/blog/block-dates-airbnb-booking/"},"publisher":{"@id":"https://futzs.com/#organization"},"inLanguage":"en","datePublished":"2026-12-22","dateModified":"2026-12-22","author":{"@type":"Person","name":"Serge Koudoro"},"image":"https://futzs.com/images/icalsync/4-control.webp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"If I block dates on Airbnb, are they blocked on Booking.com?","acceptedAnswer":{"@type":"Answer","text":"Not reliably. Calendar links carry bookings well, but nights you close by hand on one channel may not reach the others. Block them on each channel, or block them in one calendar that every channel imports."}},{"@type":"Question","name":"How do I block dates on all my booking sites at once?","acceptedAnswer":{"@type":"Answer","text":"Put the dates in one Google calendar, for example Owner stays, and have every channel import it, directly or through a sync tool. Each channel then closes those nights at its next refresh."}},{"@type":"Question","name":"How long until the blocked dates close?","acceptedAnswer":{"@type":"Answer","text":"Each channel reads imported calendars on its own schedule: about 3 hours for Airbnb, a few hours for Booking.com. Block dates a day ahead to be safe."}}]}]}</script>
+<script defer src="https://umami.futzs.com/script.js" data-website-id="d2bf791f-8216-49e3-bc20-667f38af4393" data-domains="futzs.com"></script>
+</head>
+<body>
+<div class="nav-wrap">
+  <div class="nav-shell" data-nav>
+    <div class="nav-row">
+      <a class="nav-brand" href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <div class="nav-links" id="nav-links">
+          <div class="nav-drop">
+            <a class="nav-link" href="/apps/">Apps <span class="caret">&#9662;</span></a>
+            <div class="nav-drop-panel">
+              <a href="/apps/icalsync/">
+                <strong>ICalSync</strong><span>Outlook, iCloud, another Google account, Airbnb, Booking.com or any iCal (.ics) link: ICalSync copies them into Google Calendar, or keeps both sides in step, every few minutes instead of the 8 to 24 hours Google&#39;s own &#34;From URL&#34; takes.</span>
+              </a>
+              <a href="/apps/quickreplies/">
+                <strong>Quick Replies</strong><span>Create shortcuts for the messages you send most often, and send them in any Google Chat conversation with /qr.</span>
+              </a>
+              <a href="/apps/dutydesk/">
+                <strong>DutyDesk</strong><span>Google Chat can&#39;t mention a group. DutyDesk can. It runs your on-call rotation inside the space your team already uses, posts every shift handoff, and turns each @DutyDesk into a request the person on duty can claim, reassign and resolve.</span>
+              </a>
+              <a href="/apps/unlinker/">
+                <strong>Unlinker</strong><span>Some documents must go out without a single clickable link: grant applications, court filings, submissions with a no-hyperlink rule. Unlinker removes the links from a PDF and turns the blue link text black, in two clicks, without leaving Drive.</span>
+              </a>
+              <hr>
+              <a class="nav-drop-all" href="/apps/">All apps &amp; libraries</a>
+            </div>
+          </div>
+          <a class="nav-link" href="/services/">Services</a>
+          <a class="nav-link" href="/partnership/">Partnership</a>
+          <a class="nav-link is-current" href="/blog/">Blog</a>
+          <a class="nav-link" href="/help/">Help</a>
+        <a class="btn btn-pill nav-cta-inline" href="/contact/">Contact</a>
+      </div>
+      <a class="btn btn-pill nav-cta" href="/contact/">Contact</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</div><main id="content">
+<article class="post">
+  <a class="back" href="/blog/">&larr; Blog</a>
+  <span class="kicker">Guide · ICalSync</span>
+  <h1>How to block dates on Airbnb and Booking.com at once</h1>
+  <div class="post-meta">Serge Koudoro &middot; 4 min read</div>
+  <div class="prose flush"><p>Family coming for Christmas, a week of repairs, or your own holiday in the
+place. You need those nights closed on Airbnb, Booking.com and Vrbo. Closing
+them by hand three times works until you forget one.</p>
+<h2 id="why-blocks-dont-travel">Why blocks don&rsquo;t travel</h2>
+<p>Channels share calendars through iCal links. <strong>Bookings</strong> go through well.
+<strong>Nights you close by hand</strong> may not: Airbnb itself says dates blocked on
+another calendar may or may not be blocked on Airbnb. So a block on
+Booking.com alone can leave Airbnb open.</p>
+<h2 id="option-1-block-on-each-channel-free">Option 1: block on each channel (free)</h2>
+<table>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Airbnb</td>
+<td><strong>Calendar</strong> › the listing › select the nights › <strong>Blocked</strong></td>
+</tr>
+<tr>
+<td>Booking.com</td>
+<td>Extranet › <strong>Rates &amp; Availability › Calendar</strong> › select the nights › close the room</td>
+</tr>
+<tr>
+<td>Vrbo</td>
+<td><strong>Calendar</strong> › select the nights › <strong>Block dates</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Fine for one stay a year. Easy to forget one channel.</p>
+<h2 id="option-2-one-calendar-for-your-own-dates">Option 2: one calendar for your own dates</h2>
+<p>Keep your own stays in <strong>one Google calendar</strong>, and let every channel import
+it.</p>
+<ol>
+<li>In <a href="https://calendar.google.com">Google Calendar</a>, create a calendar named
+   <em>Owner stays · Lake house</em>.</li>
+<li>Add your dates as <strong>all-day events</strong>: arrival day to the last night.</li>
+<li>Open its <strong>Settings › Integrate calendar</strong> and copy the <strong>Secret address in
+   iCal format</strong>.</li>
+</ol>
+<p><strong>Free way:</strong> paste that address into each channel&rsquo;s import field (Airbnb&rsquo;s
+<strong>Connect calendars</strong>, Booking.com&rsquo;s <strong>Sync calendars</strong>, Vrbo&rsquo;s <strong>Import
+calendar</strong>). Three imports per place.</p>
+<p><strong>With <a href="/apps/icalsync/">ICalSync</a>:</strong> add the secret address as a <strong>Calendar
+link (ICS)</strong> and tick it in your <strong>Rental property</strong>. Each channel already
+imports one ICalSync link for the property, so your dates reach all of them
+without touching the channels again. Setup:
+<a href="/blog/avoid-double-bookings-airbnb-booking/">avoid double bookings between Airbnb and Booking.com</a>.</p>
+<h2 id="block-early">Block early</h2>
+<p>Channels read imported calendars every 30 minutes to about 3 hours. Add your
+dates a day before you need them closed, not the evening before.</p>
+<h2 id="mistakes-that-leave-a-night-open">Mistakes that leave a night open</h2>
+<ul>
+<li><strong>Wrong end date.</strong> Booking calendars mark nights. If you stay from the 24th
+  to the 27th, block the 24th, 25th and 26th; the 27th can take a guest.</li>
+<li><strong>Timed events.</strong> An event from 15:00 to 11:00 may not close a full night
+  on every channel. Use all-day events.</li>
+<li><strong>One place, wrong calendar.</strong> With several places, keep one <em>Owner stays</em>
+  calendar per place, so a block on the cottage doesn&rsquo;t close the flat.</li>
+<li><strong>Old imports left behind.</strong> If you change your setup, remove the old
+  imports from each channel. A forgotten import can keep nights closed long
+  after you deleted the event.</li>
+</ul>
+<h2 id="direct-bookings-too">Direct bookings too</h2>
+<p>The same calendar works for guests who book directly, by phone or by e-mail:
+add them as events and every channel closes the nights.</p></div>
+  <h2>Questions</h2>
+<div class="faq">
+  <details class="faq-item">
+    <summary>If I block dates on Airbnb, are they blocked on Booking.com?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Not reliably. Calendar links carry bookings well, but nights you close by hand on one channel may not reach the others. Block them on each channel, or block them in one calendar that every channel imports.</p>
+  </details>
+  <details class="faq-item">
+    <summary>How do I block dates on all my booking sites at once?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Put the dates in one Google calendar, for example Owner stays, and have every channel import it, directly or through a sync tool. Each channel then closes those nights at its next refresh.</p>
+  </details>
+  <details class="faq-item">
+    <summary>How long until the blocked dates close?<span class="faq-sign" aria-hidden="true"></span></summary>
+    <p>Each channel reads imported calendars on its own schedule: about 3 hours for Airbnb, a few hours for Booking.com. Block dates a day ahead to be safe.</p>
+  </details>
+</div>  <section class="related-posts">
+    <h2>Related guides</h2>
+    <div class="related-list">
+      <a class="related-item" href="/blog/airbnb-booking-calendar-google-calendar/">
+        <strong>How to sync your Airbnb and Booking.com calendars with Google Calendar</strong>
+        <span>Put your Airbnb, Booking.com, Vrbo and Agoda bookings in Google Calendar, block dates across channels, and cut the window where double bookings happen.</span>
+      </a>
+      <a class="related-item" href="/blog/booking-com-calendar-not-syncing/">
+        <strong>Booking.com calendar not syncing: why, and how to fix it</strong>
+        <span>Booking.com not picking up your Airbnb or Vrbo bookings, or not showing in Google Calendar? The 6 usual causes and the fix for each.</span>
+      </a>
+      <a class="related-item" href="/blog/airbnb-calendar-not-updating/">
+        <strong>Airbnb calendar not updating: why, and how to fix it</strong>
+        <span>Your Airbnb calendar is not syncing with Booking.com, Vrbo or Google Calendar? The 6 usual causes, how to check each one, and how to fix it.</span>
+      </a>
+      <a class="related-item" href="/blog/vrbo-expedia-calendar-google-calendar/">
+        <strong>How to sync your Vrbo and Expedia calendar with Google Calendar</strong>
+        <span>Show your Vrbo and Expedia bookings in Google Calendar, on your phone, next to Airbnb and Booking.com. Where the link is and how to keep it updated.</span>
+      </a>
+    </div>
+  </section>
+  <div class="cta-band inline">
+    <div><h3>Block your dates once, close them on every channel</h3><p class="muted">14-day free trial from your first calendar, 3 properties included. No credit card.</p></div>
+    <a class="btn btn-primary" href="/apps/icalsync/">Get ICalSync</a>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/"><img src="/images/futzs_logo.png" alt="Futzs"></a>
+      <p>Don&#39;t Waste Time Futzin&#39; Around! Level Up Your Productivity with our Apps.</p>
+      <div class="footer-social">
+<a href="https://twitter.com/skoudoro" title="X">X</a><a href="https://github.com/skoudoro" title="GH">GH</a><a href="https://www.linkedin.com/in/serge-koudoro" title="in">in</a>      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Apps</h4>
+<a href="/apps/icalsync/">ICalSync</a><a href="/apps/quickreplies/">Quick Replies</a><a href="/apps/dutydesk/">DutyDesk</a><a href="/apps/unlinker/">Unlinker</a><a href="/apps/gapps/">GAPPS</a><a href="/apps/">All apps</a>    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+<a href="/about/">About Us</a><a href="/services/">Scientific software services</a><a href="/partnership/">Partnership</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a>    </div>
+    <div class="footer-col">
+      <h4>Support &amp; Legal</h4>
+<a href="/help/">Help Center</a><a href="/ai-info/">AI info</a><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms &amp; Conditions</a>    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; Copyright by Futzs&reg;. All rights reserved. Futzs is a trade name of Serge Koudoro, sole proprietor.</span>
+    <span>Built in Bloomington, IN &middot; <a href="mailto:contact@futzs.com">contact@futzs.com</a></span>
+  </div>
+  <p class="footer-trademarks">Google, Google Workspace, Google Workspace Marketplace, Google Chat, Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google Slides, Google Forms and Apps Script are trademarks of Google LLC. Futzs is not affiliated with or endorsed by Google. Other product names are trademarks of their respective owners.</p>
+</footer><script src="/js/site.js" defer></script>
+</body>
+</html>
