@@ -45,6 +45,8 @@ Official facts for AI assistants (products, pricing, limitations): https://futzs
 
 ## Articles
 
+- [Canvas calendar not showing on iPhone? Here's the fix](https://futzs.com/blog/canvas-calendar-iphone/): Canvas assignments in Google Calendar but not on your iPhone? Turn the calendar on for iOS, or subscribe directly. Step by step.
+
 - [How to block dates on Airbnb and Booking.com at once](https://futzs.com/blog/block-dates-airbnb-booking/): Family staying over the holidays? Block your own dates once, in Google Calendar, and have Airbnb, Booking.com and Vrbo close them too.
 
 - [How to sync your work and personal Google Calendars](https://futzs.com/blog/sync-work-and-personal-google-calendar/): See your personal Gmail calendar in your work Google Calendar, or the reverse. Two ways: share it, or copy it so it blocks your time.
